@@ -1,0 +1,354 @@
+{
+  "repository": "renewable-energy-data-analytics-portfolio",
+  "project": "RENEWABLE ENERGY \u2013 DATA ANALYTICS PORTFOLIO",
+  "department_packages": [
+    "Production",
+    "Sales",
+    "Finance",
+    "Executive_CEO"
+  ],
+  "shared_pbix": "PowerBI/Renewable_Energy_Master.pbix",
+  "file_count": 69,
+  "files": [
+    {
+      "path": "DISCLAIMER.md",
+      "size_bytes": 2217,
+      "sha256": "c151587ed331b7b1b5ef0e9a7e6083ed13288e5ef88ef44c8f84630ac9b2e126"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Dim_Branch.csv",
+      "size_bytes": 180,
+      "sha256": "e175c6ca30fddfb876e28da5a4726725466d9ddd899fc29f5d76ade9980c044d"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Dim_Customer_Type.csv",
+      "size_bytes": 86,
+      "sha256": "aedfa58d796e9a191ddecb952f6a96e9ef8c169707eef778cb600d76381406c0"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Dim_Department.csv",
+      "size_bytes": 246,
+      "sha256": "4d140597f241622ae23c5bb5eb9435bef6f77e504a9029628ae44eddf19d18fa"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Dim_Executive_Date.csv",
+      "size_bytes": 1456,
+      "sha256": "255591ae98a5df7cd04d54e83600e6fffc29dfc2d4276597a8a1a61ed4c19b46"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Dim_Executive_Geography.csv",
+      "size_bytes": 204,
+      "sha256": "3a1bc870f51117dc5b7735a372e2e70e06529a4a5808799722c85a9f888965f7"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Dim_Executive_Product.csv",
+      "size_bytes": 97,
+      "sha256": "e4e4761878129617f2c90fa48d4044290e9a2c1137b92cead218365bfd6b5470"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Dim_Plant.csv",
+      "size_bytes": 176,
+      "sha256": "0a261de1515f52bede2c2649df049a485abcaf6e1d9604631280174f42f46b3f"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Dim_Scenario.csv",
+      "size_bytes": 116,
+      "sha256": "beb2f86e0bf0a75cc3a52d51eea2dbce2d7a581cf9032cdd287399791239d926"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Fact_Department_Performance.csv",
+      "size_bytes": 9831,
+      "sha256": "183adb3aa97291fc4a8728ae858e52092dc143f5e11a373c9480524c30899a64"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Fact_Executive_Scenarios.csv",
+      "size_bytes": 2614989,
+      "sha256": "3244ecf08fddb50754aa0c72b08cfe2b60e3360d0bbba3c73158e8db9df48e71"
+    },
+    {
+      "path": "Executive_CEO/CSV_Tables/Fact_Executive_Summary.csv",
+      "size_bytes": 3218987,
+      "sha256": "3e309ea3846ae2577dc5d78a70958147f05f905072a1cdac2ace99fac90b35fa"
+    },
+    {
+      "path": "Executive_CEO/DISCLAIMER.md",
+      "size_bytes": 851,
+      "sha256": "b1f594eaeb4ef35925acb1f555747df1a722315f3ebce188f4c154f38d875cab"
+    },
+    {
+      "path": "Executive_CEO/Data_Dictionary/Executive_Data_Dictionary.csv",
+      "size_bytes": 5089,
+      "sha256": "bf2cc05414c6576ae21f0e5fcfb4ede9387876eb10b2b0f51d139573f42e410b"
+    },
+    {
+      "path": "Executive_CEO/Dataset/Executive_Analytics_Dataset.xlsx",
+      "size_bytes": 7881899,
+      "sha256": "77060ac1f09b15c913e6319b6b05c2067bf43f62b071a948c2beda8e557ff178"
+    },
+    {
+      "path": "Executive_CEO/QA_Report.json",
+      "size_bytes": 5388,
+      "sha256": "d2e4e8a21641aa95946ef5439c891e89c23dbe25f60c945755fb44d363766a69"
+    },
+    {
+      "path": "Executive_CEO/README.md",
+      "size_bytes": 2271,
+      "sha256": "c7c6f5f5dae06722dcf346b1e082f1ae33196a794c12139f6cda8787bbf8256c"
+    },
+    {
+      "path": "Executive_CEO/SQL/06_Executive_Analytics.sql",
+      "size_bytes": 5475,
+      "sha256": "ed9ba655fc1909ff2885cff8968457bcf79d1b9f083c54464399288d37103bcf"
+    },
+    {
+      "path": "Executive_CEO/Screenshots/Data_Dictionary_Reference.webp",
+      "size_bytes": 180120,
+      "sha256": "725e056826cd65dde56dbd32f1b3702fdce3adfc53ce1d38ddde637d5c7ade1d"
+    },
+    {
+      "path": "Executive_CEO/Screenshots/Executive_CEO_Dashboard.webp",
+      "size_bytes": 94810,
+      "sha256": "c13c4340a9a6cf57fc34756d271825eeae66cf50f055eb387280d391c9a5fc68"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Account.csv",
+      "size_bytes": 710,
+      "sha256": "2b02403a290e8597ffc20a256b2d57a2401b09d62f4ba6e72403248b7f20db64"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Customer.csv",
+      "size_bytes": 55975,
+      "sha256": "3514f1a91f4bf829818cb7ecfc784d8399ba2338c4565faf3bc22a285a3f62e4"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Date.csv",
+      "size_bytes": 68317,
+      "sha256": "88f0cabf3c2751d92a6e0a8f33e88d96fb06f6f310daa8a4a9da285ae2f0aa1a"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Department.csv",
+      "size_bytes": 246,
+      "sha256": "4d140597f241622ae23c5bb5eb9435bef6f77e504a9029628ae44eddf19d18fa"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Geography.csv",
+      "size_bytes": 380,
+      "sha256": "6fc60191e075851ca6972db8be65059a6e405f0416cf4eee030a82c4065b451a"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Material.csv",
+      "size_bytes": 296,
+      "sha256": "ba920c413777affe1d2bf4e0bb59e4e1b043fc5342051be8db3f4aa023d858be"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Product.csv",
+      "size_bytes": 302,
+      "sha256": "8a49fbcc01d5d3d6b069fca80c8154872fea681b841400ab5bcb9479e8d64519"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Supplier.csv",
+      "size_bytes": 760,
+      "sha256": "e39a25f3528bcc46cd225aefd5a59d88b5d0894045b1055738b920268b24f6c6"
+    },
+    {
+      "path": "Finance/CSV_Tables/Dim_Warehouse.csv",
+      "size_bytes": 218,
+      "sha256": "1dffb473eb2a1fa3dac204c43ac99bf9a300cab6adadaae3029b889845a5c79e"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Budget.csv",
+      "size_bytes": 114668,
+      "sha256": "c89e8ab2aa72a1019e85cb222389a3625dbb4582d7134d664f734c46dae49f97"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_CashFlow.csv",
+      "size_bytes": 57783,
+      "sha256": "0713e74df03d08d9d3a3d7c96beddd4ff3521c3e9d8045816e47a320cc13b8ce"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Department_Performance.csv",
+      "size_bytes": 9831,
+      "sha256": "183adb3aa97291fc4a8728ae858e52092dc143f5e11a373c9480524c30899a64"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Forecast.csv",
+      "size_bytes": 190254,
+      "sha256": "214bd3a47155c8ac0d93790a88dd8becc6755729166d42ba04591ea6d1f503aa"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_GL_Transactions.csv",
+      "size_bytes": 868124,
+      "sha256": "578bdc1f942c9caee9cdbd564c218c195f4a82009c9a1564b74514bc34d5c937"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Inventory.csv",
+      "size_bytes": 222665,
+      "sha256": "646cc69357b54b2b4df7b0d6bb6e7985c78f23801b0df194e56152586d2bd800"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Operating_Expenses.csv",
+      "size_bytes": 124077,
+      "sha256": "67e2d0f9125ada615a9eda068b88746e2b75600c36730713cf5aa0416f236095"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Payables.csv",
+      "size_bytes": 244230,
+      "sha256": "a545d29a97a04ed239054de944f567413163da6e2c3548ae42f0ebf1cfa080c6"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Production.csv",
+      "size_bytes": 846271,
+      "sha256": "24d6923469279fa9f60ea35e671f63ed2a9179bf1c87df18fd662dc68960f0df"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Purchase.csv",
+      "size_bytes": 806435,
+      "sha256": "af637dd519b760a14d327b52d946c9698dd33b26d14671ae0eec7b23a13afdef"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Receivables.csv",
+      "size_bytes": 296076,
+      "sha256": "d749149b055a6c433c1c1fb4de176e40c7fd7e31790057c96da86287a92e9b49"
+    },
+    {
+      "path": "Finance/CSV_Tables/Fact_Sales.csv",
+      "size_bytes": 1054602,
+      "sha256": "6b29b77ba85f58593db59566a2f0989b0eaabb6b3f0571d0b809694794127396"
+    },
+    {
+      "path": "Finance/DISCLAIMER.md",
+      "size_bytes": 669,
+      "sha256": "0cf6ecc1822072463ce346004702bca9493dcc480f9bd990f81eb8630b74a1d4"
+    },
+    {
+      "path": "Finance/Data_Dictionary/Finance_Data_Dictionary.csv",
+      "size_bytes": 6199,
+      "sha256": "0b2947618837506cd103c067d010b7b840736f77e7d43fee45cea6fd061761c6"
+    },
+    {
+      "path": "Finance/Dataset/Finance_Analytics_Dataset.xlsx",
+      "size_bytes": 3709821,
+      "sha256": "e874efb880e96208964966bc1a8d57ce0a6974c94da0f68e945c99e7e5e8cfb1"
+    },
+    {
+      "path": "Finance/QA_Report.json",
+      "size_bytes": 7433,
+      "sha256": "4577784fbe5948e79e872f6b11626427fae01488eda0f669153ac8f15e165974"
+    },
+    {
+      "path": "Finance/README.md",
+      "size_bytes": 2152,
+      "sha256": "291053d743170e71b8ab416744874324fe53b97bf298671c3a2d9ec69139c99f"
+    },
+    {
+      "path": "Finance/SQL/05_Finance_Analytics.sql",
+      "size_bytes": 57422,
+      "sha256": "3e7a59e85c486a664d3115919ba84f4415f3d3cf0d553dcbe20d7359d9bda3d4"
+    },
+    {
+      "path": "Finance/Screenshots/Data_Dictionary_Reference.webp",
+      "size_bytes": 180120,
+      "sha256": "725e056826cd65dde56dbd32f1b3702fdce3adfc53ce1d38ddde637d5c7ade1d"
+    },
+    {
+      "path": "Finance/Screenshots/Finance_Analytics_Dashboard.webp",
+      "size_bytes": 93538,
+      "sha256": "b37ff79d7e2dc5d0b6bfacc13cc5405aad0622422d48a429e72d038eb0a24ed2"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1273,
+      "sha256": "d72b1b98648408a0afe468c35bcd315514c77ced6e880d1615d9faab852d37b8"
+    },
+    {
+      "path": "PowerBI/Renewable_Energy_Master.pbix",
+      "size_bytes": 28707466,
+      "sha256": "b9fdb940eeee114befa4a66297f1962cc9cad086ed7787882014fd519815820e"
+    },
+    {
+      "path": "Production/DISCLAIMER.md",
+      "size_bytes": 853,
+      "sha256": "529d185fea4826cafc7126914455e406af68f243009dc3c7bffb6697601a4484"
+    },
+    {
+      "path": "Production/Data_Dictionary/Production_Data_Dictionary.csv",
+      "size_bytes": 2440,
+      "sha256": "23dd8da8222a5c162a50fcf4702617a859a6a0af0bbe70f10dc2bfb890449980"
+    },
+    {
+      "path": "Production/Dataset/Production_Analytics_Dataset.xlsx",
+      "size_bytes": 1294743,
+      "sha256": "29b263bda159d7d4936f0eb181c9b4a44aa779b683ee0f88a17b0596348f8539"
+    },
+    {
+      "path": "Production/QA_Report.json",
+      "size_bytes": 4566,
+      "sha256": "d7a43f679be3e15ee45a40331ab6e7349ac83a6e9a41a7feae12d70ca31071dd"
+    },
+    {
+      "path": "Production/README.md",
+      "size_bytes": 3081,
+      "sha256": "e87d77f7b550a090a097955711ce9d64b8a261c39f2cd2e78e8ed95e750911ea"
+    },
+    {
+      "path": "Production/SQL/03_Production_Analytics.sql",
+      "size_bytes": 9506,
+      "sha256": "4f658002fdbb7be3bbf1bb85bb87e458ecfd5f783036f5e3a0cc6efeb78996af"
+    },
+    {
+      "path": "Production/Screenshots/Data_Dictionary_Reference.webp",
+      "size_bytes": 180120,
+      "sha256": "725e056826cd65dde56dbd32f1b3702fdce3adfc53ce1d38ddde637d5c7ade1d"
+    },
+    {
+      "path": "Production/Screenshots/Production_Analytics_Dashboard.webp",
+      "size_bytes": 80804,
+      "sha256": "4f5e9202b7d480c445a3f7e38e1765961bbe274e30b7897f3c8092f44a42dd78"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4532,
+      "sha256": "593bbaf6f48ff8b997d8fca31f10560554035d9a1e661ff119ec458206e818b3"
+    },
+    {
+      "path": "Sales/DISCLAIMER.md",
+      "size_bytes": 850,
+      "sha256": "56b8fdf3426726dc9d8770a7de02efe5363ea8647244ba7d32dac1d273b389a3"
+    },
+    {
+      "path": "Sales/Data_Dictionary/Sales_Data_Dictionary.csv",
+      "size_bytes": 3354,
+      "sha256": "98ef70d1850f6b0d10e24db43c29825a59e5f7d0f9e0d95682fda8a77abfb354"
+    },
+    {
+      "path": "Sales/Dataset/Sales_Analytics_Dataset.xlsx",
+      "size_bytes": 2150953,
+      "sha256": "c1bc855f6e7bf3a82e171559dc06141d4ac4bf3186f9130f15107e27ae354c87"
+    },
+    {
+      "path": "Sales/QA_Report.json",
+      "size_bytes": 5164,
+      "sha256": "8bb41356e7992a8e38561e30fa8d24c799380b7c09b9f3f684670afedba659ed"
+    },
+    {
+      "path": "Sales/README.md",
+      "size_bytes": 1996,
+      "sha256": "f173ab098886d8094b219d6cb082259b1a3fee5685ee07b05a0e5605726b5e4e"
+    },
+    {
+      "path": "Sales/SQL/04_Sales_Analytics.sql",
+      "size_bytes": 28300,
+      "sha256": "61d2860dd5b367d8988d42513a33c3d6b1f5598636cf2b68e5bf57419750130f"
+    },
+    {
+      "path": "Sales/Screenshots/Data_Dictionary_Reference.webp",
+      "size_bytes": 180120,
+      "sha256": "725e056826cd65dde56dbd32f1b3702fdce3adfc53ce1d38ddde637d5c7ade1d"
+    },
+    {
+      "path": "Sales/Screenshots/Sales_Analytics_Dashboard.webp",
+      "size_bytes": 86268,
+      "sha256": "0dbe804a91351a4a5b8acca38a66a96046e321b7d045850b7ab93edd69e18eb9"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Geography_ID,Country,State,City,Region
+G001,India,Gujarat,Surat,West
+G002,India,Gujarat,Ahmedabad,West
+G003,India,Maharashtra,Pune,West
+G004,India,Rajasthan,Jaipur,North
+G005,India,Tamil Nadu,Chennai,South
+G006,India,Telangana,Hyderabad,South
+G007,India,Karnataka,Bengaluru,South
+G008,India,Delhi,New Delhi,North
+G009,UAE,Dubai,Dubai,Export
+G010,USA,California,Los Angeles,Export

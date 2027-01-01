@@ -1,0 +1,181 @@
+{
+  "package": "Production Analytics",
+  "dataset_file": "Dataset/Production_Analytics_Dataset.xlsx",
+  "workbook_worksheets": {
+    "Fact_Production": {
+      "rows": 10000,
+      "columns": [
+        "Production_Record_ID",
+        "Batch_ID",
+        "Production_Date",
+        "Production_Line_ID",
+        "Product_ID",
+        "Shift_ID",
+        "Machine_ID",
+        "Operator_ID",
+        "Planned_Production_MW",
+        "Actual_Production_MW",
+        "Good_Production_MW",
+        "Rejected_Production_MW",
+        "Machine_Downtime_Hours",
+        "Production_Cost_INR",
+        "Cost_per_Watt_INR",
+        "Batch_Status"
+      ],
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Date": {
+      "rows": 731,
+      "columns": [
+        "Date",
+        "Date_Key",
+        "Day",
+        "Day_Name",
+        "Week_Number",
+        "Month_Number",
+        "Month_Name",
+        "Month_Start",
+        "Quarter",
+        "Calendar_Year",
+        "Financial_Year"
+      ],
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Product": {
+      "rows": 20,
+      "columns": [
+        "Product_ID",
+        "Product_Name",
+        "Module_Wattage_W",
+        "Technology",
+        "Module_Type"
+      ],
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_ProductionLine": {
+      "rows": 5,
+      "columns": [
+        "Production_Line_ID",
+        "Production_Line",
+        "Line_Type",
+        "Rated_Capacity_MW",
+        "Plant_Location"
+      ],
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Shift": {
+      "rows": 3,
+      "columns": [
+        "Shift_ID",
+        "Shift_Name",
+        "Shift_Timing",
+        "Shift_Duration_Hours"
+      ],
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Machine": {
+      "rows": 15,
+      "columns": [
+        "Machine_ID",
+        "Machine_Name",
+        "Machine_Type",
+        "Production_Line_ID",
+        "Machine_Status"
+      ],
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Operator": {
+      "rows": 50,
+      "columns": [
+        "Operator_ID",
+        "Operator_Name",
+        "Production_Line_ID",
+        "Primary_Shift",
+        "Supervisor",
+        "Employment_Status"
+      ],
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Production_Target": {
+      "rows": 2400,
+      "columns": [
+        "Target_ID",
+        "Month_Start",
+        "Production_Line_ID",
+        "Product_ID",
+        "Planned_Production_MW"
+      ],
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    }
+  },
+  "key_checks": {
+    "Fact_Production.Production_Record_ID": {
+      "nulls": 0,
+      "distinct": 10000,
+      "rows": 10000,
+      "unique_non_null": true
+    },
+    "Dim_Date.Date_Key": {
+      "nulls": 0,
+      "distinct": 731,
+      "rows": 731,
+      "unique_non_null": true
+    },
+    "Dim_Product.Product_ID": {
+      "nulls": 0,
+      "distinct": 20,
+      "rows": 20,
+      "unique_non_null": true
+    },
+    "Dim_ProductionLine.Production_Line_ID": {
+      "nulls": 0,
+      "distinct": 5,
+      "rows": 5,
+      "unique_non_null": true
+    },
+    "Dim_Shift.Shift_ID": {
+      "nulls": 0,
+      "distinct": 3,
+      "rows": 3,
+      "unique_non_null": true
+    },
+    "Dim_Machine.Machine_ID": {
+      "nulls": 0,
+      "distinct": 15,
+      "rows": 15,
+      "unique_non_null": true
+    },
+    "Dim_Operator.Operator_ID": {
+      "nulls": 0,
+      "distinct": 50,
+      "rows": 50,
+      "unique_non_null": true
+    },
+    "Fact_Production_Target.Target_ID": {
+      "nulls": 0,
+      "distinct": 2400,
+      "rows": 2400,
+      "unique_non_null": true
+    }
+  },
+  "production_date_min": "2024-01-01",
+  "production_date_max": "2025-12-31",
+  "production_date_parse_failures": 0,
+  "pbix_file": "Shared_PowerBI/Renewable_Energy.pbix",
+  "pbix_size_bytes": 28707466,
+  "sql_file": "SQL/03_Production_Analytics.sql",
+  "sql_validation_status": "Static review only; SQL was not executed against a database.",
+  "observations": [
+    "The SQL contains a reference to Good_Output_MW, while the supplied workbook field is Good_Production_MW; verify the database schema before execution.",
+    "The target-achievement SQL joins Fact_Production to target rows using Production_Date = Month_Start. This may match only the first day of each month and should be reviewed before relying on monthly totals.",
+    "The SQL file includes repeated/overlapping query sections and DESCRIBE statements; the original SQL file is preserved without alteration."
+  ]
+}

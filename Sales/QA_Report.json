@@ -1,0 +1,216 @@
+{
+  "package": "Sales Analytics",
+  "source_workbook": "Dataset/Sales_Analytics_Dataset.xlsx",
+  "worksheets": {
+    "Fact_Sales": {
+      "rows": 10000,
+      "columns": 26,
+      "null_cells": 0,
+      "duplicate_full_rows": 0,
+      "fields": [
+        "Sales_ID",
+        "Order_ID",
+        "Invoice_ID",
+        "Order_Date",
+        "Geography_ID",
+        "Country",
+        "State",
+        "City",
+        "Region",
+        "Distributor_ID",
+        "Branch_ID",
+        "Product_ID",
+        "Salesperson_ID",
+        "Sales_Channel",
+        "Order_Qty_MW",
+        "Module_Wattage_W",
+        "Unit_Price_INR_per_Watt",
+        "Gross_Revenue_INR",
+        "Discount_INR",
+        "Net_Revenue_INR",
+        "Product_Cost_INR",
+        "Gross_Profit_INR",
+        "Order_Status",
+        "Payment_Status",
+        "Collection_Amount_INR",
+        "Pending_Amount_INR"
+      ]
+    },
+    "Dim_Date": {
+      "rows": 731,
+      "columns": 11,
+      "null_cells": 0,
+      "duplicate_full_rows": 0,
+      "fields": [
+        "Date",
+        "Date_Key",
+        "Day",
+        "Day_Name",
+        "Week_Number",
+        "Month_Number",
+        "Month_Name",
+        "Month_Start",
+        "Quarter",
+        "Calendar_Year",
+        "Financial_Year"
+      ]
+    },
+    "Dim_Geography": {
+      "rows": 52,
+      "columns": 5,
+      "null_cells": 0,
+      "duplicate_full_rows": 0,
+      "fields": [
+        "Geography_ID",
+        "Country",
+        "State",
+        "City",
+        "Region"
+      ]
+    },
+    "Dim_Distributor": {
+      "rows": 300,
+      "columns": 11,
+      "null_cells": 0,
+      "duplicate_full_rows": 0,
+      "fields": [
+        "Distributor_ID",
+        "Distributor_Name",
+        "Partner_Type",
+        "Geography_ID",
+        "Country",
+        "State",
+        "City",
+        "Region",
+        "Onboarding_Date",
+        "Partner_Status",
+        "Credit_Term_Days"
+      ]
+    },
+    "Dim_Branch": {
+      "rows": 50,
+      "columns": 9,
+      "null_cells": 0,
+      "duplicate_full_rows": 0,
+      "fields": [
+        "Branch_ID",
+        "Branch_Name",
+        "Geography_ID",
+        "Country",
+        "State",
+        "City",
+        "Region",
+        "Branch_Type",
+        "Branch_Manager"
+      ]
+    },
+    "Dim_Product": {
+      "rows": 20,
+      "columns": 6,
+      "null_cells": 0,
+      "duplicate_full_rows": 0,
+      "fields": [
+        "Product_ID",
+        "Product_Name",
+        "Technology",
+        "Module_Wattage_W",
+        "Module_Type",
+        "Product_Category"
+      ]
+    },
+    "Dim_Salesperson": {
+      "rows": 100,
+      "columns": 7,
+      "null_cells": 0,
+      "duplicate_full_rows": 0,
+      "fields": [
+        "Salesperson_ID",
+        "Salesperson_Name",
+        "Sales_Team",
+        "Sales_Manager",
+        "Branch_ID",
+        "Branch_Name",
+        "Employment_Status"
+      ]
+    },
+    "Fact_Sales_Target": {
+      "rows": 1200,
+      "columns": 10,
+      "null_cells": 0,
+      "duplicate_full_rows": 0,
+      "fields": [
+        "Target_ID",
+        "Month_Start",
+        "Branch_ID",
+        "Geography_ID",
+        "Sales_Target_MW",
+        "Revenue_Target_INR",
+        "Leads",
+        "Qualified_Leads",
+        "Quotations",
+        "Orders_Won"
+      ]
+    }
+  },
+  "key_checks": {
+    "Fact_Sales.Sales_ID": {
+      "rows": 10000,
+      "nulls": 0,
+      "distinct": 10000,
+      "unique_non_null": true
+    },
+    "Fact_Sales_Target.Target_ID": {
+      "rows": 1200,
+      "nulls": 0,
+      "distinct": 1200,
+      "unique_non_null": true
+    },
+    "Dim_Date.Date_Key": {
+      "rows": 731,
+      "nulls": 0,
+      "distinct": 731,
+      "unique_non_null": true
+    },
+    "Dim_Distributor.Distributor_ID": {
+      "rows": 300,
+      "nulls": 0,
+      "distinct": 300,
+      "unique_non_null": true
+    },
+    "Dim_Geography.Geography_ID": {
+      "rows": 52,
+      "nulls": 0,
+      "distinct": 52,
+      "unique_non_null": true
+    },
+    "Dim_Branch.Branch_ID": {
+      "rows": 50,
+      "nulls": 0,
+      "distinct": 50,
+      "unique_non_null": true
+    },
+    "Dim_Product.Product_ID": {
+      "rows": 20,
+      "nulls": 0,
+      "distinct": 20,
+      "unique_non_null": true
+    },
+    "Dim_Salesperson.Salesperson_ID": {
+      "rows": 100,
+      "nulls": 0,
+      "distinct": 100,
+      "unique_non_null": true
+    }
+  },
+  "order_date_min": "2024-01-01",
+  "order_date_max": "2025-12-31",
+  "pbix_file": "Shared_PowerBI/Renewable_Energy.pbix",
+  "pbix_size_bytes": 28707466,
+  "sql_file": "SQL/04_Sales_Analytics.sql",
+  "sql_validation_status": "Static review only; SQL was not executed against a database.",
+  "observations": [
+    "The SQL contains repeated query topics and a repeated Query 22 label; the original SQL file is preserved unchanged.",
+    "The SQL references table and column names in lowercase/underscore style. Confirm that these identifiers match the target database schema before execution.",
+    "The sales target conversion queries aggregate leads, qualified leads, quotations, and orders from Fact_Sales_Target; confirm the grain and intended aggregation before interpreting the funnel as distinct lead-level conversion."
+  ]
+}

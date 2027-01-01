@@ -1,0 +1,6 @@
+Scenario_ID,Scenario_Name
+ACT,Actual
+BUD,Budget
+BASE,Base Forecast
+OPT,Optimistic Forecast
+PES,Pessimistic Forecast

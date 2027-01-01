@@ -1,0 +1,208 @@
+{
+  "package": "Executive / CEO Analytics",
+  "selected_tables": [
+    "Fact_Executive_Summary",
+    "Fact_Executive_Scenarios",
+    "Fact_Department_Performance",
+    "Dim_Executive_Date",
+    "Dim_Executive_Product",
+    "Dim_Executive_Geography",
+    "Dim_Plant",
+    "Dim_Branch",
+    "Dim_Customer_Type",
+    "Dim_Scenario",
+    "Dim_Department"
+  ],
+  "selected_rows_total": 32539,
+  "table_profiles": {
+    "Fact_Executive_Summary": {
+      "rows": 6480,
+      "columns": 53,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Executive_Scenarios": {
+      "rows": 25920,
+      "columns": 12,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Department_Performance": {
+      "rows": 72,
+      "columns": 8,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Executive_Date": {
+      "rows": 36,
+      "columns": 6,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Executive_Product": {
+      "rows": 4,
+      "columns": 2,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Executive_Geography": {
+      "rows": 5,
+      "columns": 5,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Plant": {
+      "rows": 3,
+      "columns": 4,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Branch": {
+      "rows": 6,
+      "columns": 3,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Customer_Type": {
+      "rows": 3,
+      "columns": 2,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Scenario": {
+      "rows": 5,
+      "columns": 2,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Department": {
+      "rows": 5,
+      "columns": 3,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    }
+  },
+  "dimension_key_checks": {
+    "Dim_Executive_Date.Month_Start": {
+      "rows": 36,
+      "nulls": 0,
+      "distinct": 36,
+      "unique_non_null": true
+    },
+    "Dim_Executive_Product.Product_ID": {
+      "rows": 4,
+      "nulls": 0,
+      "distinct": 4,
+      "unique_non_null": true
+    },
+    "Dim_Executive_Geography.Geography_ID": {
+      "rows": 5,
+      "nulls": 0,
+      "distinct": 5,
+      "unique_non_null": true
+    },
+    "Dim_Plant.Plant_ID": {
+      "rows": 3,
+      "nulls": 0,
+      "distinct": 3,
+      "unique_non_null": true
+    },
+    "Dim_Branch.Branch_ID": {
+      "rows": 6,
+      "nulls": 0,
+      "distinct": 6,
+      "unique_non_null": true
+    },
+    "Dim_Customer_Type.Customer_Type_ID": {
+      "rows": 3,
+      "nulls": 0,
+      "distinct": 3,
+      "unique_non_null": true
+    },
+    "Dim_Scenario.Scenario_ID": {
+      "rows": 5,
+      "nulls": 0,
+      "distinct": 5,
+      "unique_non_null": true
+    },
+    "Dim_Department.Department_ID": {
+      "rows": 5,
+      "nulls": 0,
+      "distinct": 5,
+      "unique_non_null": true
+    }
+  },
+  "relationships": {
+    "rows": 13,
+    "active": 13,
+    "cardinality": {
+      "1:*": 13
+    }
+  },
+  "source_workbook_validation": [
+    {
+      "Validation_Check": "Total Fact Rows",
+      "Observed_Value": 50000,
+      "Expected_Value": "50,000",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Balanced GL Journals",
+      "Observed_Value": 6000,
+      "Expected_Value": "6,000 journals",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Maximum Journal Imbalance INR",
+      "Observed_Value": 0,
+      "Expected_Value": "0.00",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Sales vs GL Net Revenue 2024 INR",
+      "Observed_Value": -1.52587890625e-05,
+      "Expected_Value": "0.00",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Sales vs GL Net Revenue 2025 INR",
+      "Observed_Value": -7.62939453125e-06,
+      "Expected_Value": "0.00",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Actual Data Period",
+      "Observed_Value": "2024-01 to 2025-12",
+      "Expected_Value": "2024-01 to 2025-12",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Forecast Data Period",
+      "Observed_Value": "2026",
+      "Expected_Value": "2026",
+      "Status": "PASS"
+    }
+  ],
+  "model_notes": [
+    "Fact_Executive_Summary is a dashboard-ready executive fact table.",
+    "Fact_Executive_Scenarios contains Budget, Base, Optimistic and Pessimistic scenarios.",
+    "Fact_Department_Performance is a management allocation source for department contribution; it is not statutory segment profit.",
+    "Do not combine executive summary totals with detailed transaction fact totals in the same KPI; this can double count.",
+    "Purchase and inventory indicators are included as CEO-level summary metrics; this is not a separate Purchase & Inventory dashboard."
+  ],
+  "sql_static_review": {
+    "file": "SQL/06_Executive_Analytics.sql",
+    "lines": 191,
+    "execution_status": "Not executed against a database.",
+    "observations": [
+      "SQL uses pahal_executive schema; confirm schema and table names before execution.",
+      "Queries aggregate Fact_Executive_Summary and Fact_Executive_Scenarios separately; do not join raw facts without checking grain.",
+      "SQL formatting and calculations have not been runtime-tested."
+    ]
+  },
+  "pbix": {
+    "file": "Shared_PowerBI/Renewable_Energy.pbix",
+    "size_bytes": 28707466,
+    "status": "Included as supplied; not runtime-validated."
+  }
+}

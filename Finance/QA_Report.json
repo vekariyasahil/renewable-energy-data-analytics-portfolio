@@ -1,0 +1,289 @@
+{
+  "package": "Finance Analytics",
+  "fact_tables": [
+    "Fact_Sales",
+    "Fact_Production",
+    "Fact_Purchase",
+    "Fact_GL_Transactions",
+    "Fact_Receivables",
+    "Fact_Payables",
+    "Fact_Inventory",
+    "Fact_CashFlow",
+    "Fact_Operating_Expenses",
+    "Fact_Department_Performance",
+    "Fact_Forecast",
+    "Fact_Budget"
+  ],
+  "dimension_tables": [
+    "Dim_Date",
+    "Dim_Account",
+    "Dim_Department",
+    "Dim_Product",
+    "Dim_Material",
+    "Dim_Supplier",
+    "Dim_Geography",
+    "Dim_Warehouse",
+    "Dim_Customer"
+  ],
+  "fact_row_total": 50000,
+  "model_table_count": 21,
+  "table_profiles": {
+    "Fact_Sales": {
+      "rows": 9000,
+      "columns": 10,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Production": {
+      "rows": 8000,
+      "columns": 8,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Purchase": {
+      "rows": 8000,
+      "columns": 10,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_GL_Transactions": {
+      "rows": 12000,
+      "columns": 8,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Receivables": {
+      "rows": 3000,
+      "columns": 8,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Payables": {
+      "rows": 2500,
+      "columns": 8,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Inventory": {
+      "rows": 1500,
+      "columns": 11,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_CashFlow": {
+      "rows": 500,
+      "columns": 8,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Operating_Expenses": {
+      "rows": 2000,
+      "columns": 5,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Department_Performance": {
+      "rows": 72,
+      "columns": 8,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Forecast": {
+      "rows": 2000,
+      "columns": 8,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Fact_Budget": {
+      "rows": 1428,
+      "columns": 7,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Date": {
+      "rows": 1096,
+      "columns": 9,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Account": {
+      "rows": 14,
+      "columns": 5,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Department": {
+      "rows": 5,
+      "columns": 3,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Product": {
+      "rows": 8,
+      "columns": 4,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Material": {
+      "rows": 8,
+      "columns": 4,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Supplier": {
+      "rows": 30,
+      "columns": 3,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Geography": {
+      "rows": 10,
+      "columns": 5,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Warehouse": {
+      "rows": 5,
+      "columns": 4,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    },
+    "Dim_Customer": {
+      "rows": 1494,
+      "columns": 4,
+      "null_cells": 0,
+      "duplicate_full_rows": 0
+    }
+  },
+  "dimension_key_checks": {
+    "Dim_Account.Account_ID": {
+      "rows": 14,
+      "nulls": 0,
+      "distinct": 14,
+      "unique_non_null": true
+    },
+    "Dim_Department.Department_ID": {
+      "rows": 5,
+      "nulls": 0,
+      "distinct": 5,
+      "unique_non_null": true
+    },
+    "Dim_Product.Product_ID": {
+      "rows": 8,
+      "nulls": 0,
+      "distinct": 8,
+      "unique_non_null": true
+    },
+    "Dim_Material.Material_ID": {
+      "rows": 8,
+      "nulls": 0,
+      "distinct": 8,
+      "unique_non_null": true
+    },
+    "Dim_Supplier.Supplier_ID": {
+      "rows": 30,
+      "nulls": 0,
+      "distinct": 30,
+      "unique_non_null": true
+    },
+    "Dim_Geography.Geography_ID": {
+      "rows": 10,
+      "nulls": 0,
+      "distinct": 10,
+      "unique_non_null": true
+    },
+    "Dim_Warehouse.Warehouse_ID": {
+      "rows": 5,
+      "nulls": 0,
+      "distinct": 5,
+      "unique_non_null": true
+    },
+    "Dim_Customer.Customer_ID": {
+      "rows": 1494,
+      "nulls": 0,
+      "distinct": 1494,
+      "unique_non_null": true
+    },
+    "Dim_Date.Date": {
+      "rows": 1096,
+      "nulls": 0,
+      "distinct": 1096,
+      "unique_non_null": true
+    }
+  },
+  "relationship_metadata": {
+    "relationship_rows": 31,
+    "active_relationships": 31,
+    "cardinality_counts": {
+      "1:*": 31
+    }
+  },
+  "workbook_validation_summary": [
+    {
+      "Validation_Check": "Total Fact Rows",
+      "Observed_Value": 50000,
+      "Expected_Value": "50,000",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Balanced GL Journals",
+      "Observed_Value": 6000,
+      "Expected_Value": "6,000 journals",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Maximum Journal Imbalance INR",
+      "Observed_Value": 0,
+      "Expected_Value": "0.00",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Sales vs GL Net Revenue 2024 INR",
+      "Observed_Value": -1.52587890625e-05,
+      "Expected_Value": "0.00",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Sales vs GL Net Revenue 2025 INR",
+      "Observed_Value": -7.62939453125e-06,
+      "Expected_Value": "0.00",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Actual Data Period",
+      "Observed_Value": "2024-01 to 2025-12",
+      "Expected_Value": "2024-01 to 2025-12",
+      "Status": "PASS"
+    },
+    {
+      "Validation_Check": "Forecast Data Period",
+      "Observed_Value": "2026",
+      "Expected_Value": "2026",
+      "Status": "PASS"
+    }
+  ],
+  "date_key_issue": {
+    "worksheet": "Dim_Date",
+    "column": "Date_Key",
+    "finding": "Original Excel cells are stored with date formatting although their underlying values are YYYYMMDD integers. openpyxl reads them as #VALUE!/errors and pandas reads the entire Date_Key column as null.",
+    "handling": "Original workbook preserved unchanged. In the derived CSV export only, Date_Key is reconstructed as YYYYMMDD from the valid Date column."
+  },
+  "sql_static_review": {
+    "file": "SQL/05_Finance_Analytics.sql",
+    "lines": 2118,
+    "query_label_occurrences": 37,
+    "execution_status": "Not executed against a database.",
+    "observations": [
+      "The SQL includes a CROSS JOIN between Fact_Receivables and Fact_Payables in the Working Capital query; SUMs over the multiplied result can be inflated. Use independent scalar aggregates or pre-aggregate each table before joining.",
+      "The vw_fact_sales_clean view uses SELECT DISTINCT *. This removes only fully identical rows; it does not guarantee one row per Sales_Invoice_ID.",
+      "The script switches between pahal_finance and pahal_sales. Confirm both schemas exist and the intended tables are available before running.",
+      "Several query numbers are reused and some sections repeat the same analysis; the original SQL is preserved unchanged.",
+      "The Receivable Days and Payable Days calculations use due-date minus invoice-date weighted by outstanding amount; confirm this is the intended business definition before using as DSO/DPO."
+    ]
+  },
+  "pbix": {
+    "file": "Shared_PowerBI/Renewable_Energy.pbix",
+    "size_bytes": 28707466,
+    "status": "Included as supplied; not runtime-validated."
+  }
+}

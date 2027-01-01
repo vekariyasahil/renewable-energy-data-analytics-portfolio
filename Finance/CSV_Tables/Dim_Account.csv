@@ -1,0 +1,15 @@
+Account_ID,Account_Name,Account_Group,Statement_Type,Normal_Balance
+4000,Product Revenue,Revenue,P&L,Credit
+4010,Sales Returns & Discounts,Contra Revenue,P&L,Debit
+5000,Raw Material COGS,COGS,P&L,Debit
+5010,Manufacturing Conversion Cost,COGS,P&L,Debit
+6000,Employee & Admin OPEX,Operating Expense,P&L,Debit
+6010,Selling & Logistics Expense,Operating Expense,P&L,Debit
+6100,Depreciation,Depreciation,P&L,Debit
+6200,Finance Cost,Finance Cost,P&L,Debit
+6300,Income Tax,Tax,P&L,Debit
+1000,Cash & Bank,Asset,Balance Sheet,Debit
+1100,Trade Receivables,Asset,Balance Sheet,Debit
+1200,Inventory,Asset,Balance Sheet,Debit
+2000,Trade Payables,Liability,Balance Sheet,Credit
+2100,Term Debt,Liability,Balance Sheet,Credit
