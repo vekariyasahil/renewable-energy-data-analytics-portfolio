@@ -1,0 +1,51 @@
+﻿Branch_ID,Branch_Name,Geography_ID,Country,State,City,Region,Branch_Type,Branch_Manager
+BR001,Surat Branch 01,GEO0002,India,Gujarat,Surat,West,Regional Office,Branch Manager 01
+BR002,Pune Branch 02,GEO0007,India,Maharashtra,Pune,West,Sales Branch,Branch Manager 02
+BR003,Kochi Branch 03,GEO0027,India,Kerala,Kochi,South,Sales Branch,Branch Manager 03
+BR004,Noida Branch 04,GEO0014,India,Uttar Pradesh,Noida,North,Sales Branch,Branch Manager 04
+BR005,Noida Branch 05,GEO0014,India,Uttar Pradesh,Noida,North,Regional Office,Branch Manager 05
+BR006,Ranchi Branch 06,GEO0030,India,Jharkhand,Ranchi,East,Sales Branch,Branch Manager 06
+BR007,Kolkata Branch 07,GEO0029,India,West Bengal,Kolkata,East,Sales Branch,Branch Manager 07
+BR008,Melbourne Branch 08,GEO0052,Australia,Victoria,Melbourne,International,Export Office,Branch Manager 08
+BR009,Mumbai Branch 09,GEO0006,India,Maharashtra,Mumbai,West,Regional Office,Branch Manager 09
+BR010,Lucknow Branch 10,GEO0013,India,Uttar Pradesh,Lucknow,North,Sales Branch,Branch Manager 10
+BR011,Kolkata Branch 11,GEO0029,India,West Bengal,Kolkata,East,Sales Branch,Branch Manager 11
+BR012,Rajkot Branch 12,GEO0003,India,Gujarat,Rajkot,West,Sales Branch,Branch Manager 12
+BR013,Noida Branch 13,GEO0014,India,Uttar Pradesh,Noida,North,Regional Office,Branch Manager 13
+BR014,Bhubaneswar Branch 14,GEO0028,India,Odisha,Bhubaneswar,East,Sales Branch,Branch Manager 14
+BR015,Dubai Branch 15,GEO0033,UAE,Dubai,Dubai,International,Export Office,Branch Manager 15
+BR016,Nagpur Branch 16,GEO0008,India,Maharashtra,Nagpur,West,Sales Branch,Branch Manager 16
+BR017,Dubai Branch 17,GEO0033,UAE,Dubai,Dubai,International,Export Office,Branch Manager 17
+BR018,Nagpur Branch 18,GEO0008,India,Maharashtra,Nagpur,West,Sales Branch,Branch Manager 18
+BR019,Doha Branch 19,GEO0048,Qatar,Doha,Doha,International,Export Office,Branch Manager 19
+BR020,Chennai Branch 20,GEO0021,India,Tamil Nadu,Chennai,South,Sales Branch,Branch Manager 20
+BR021,Abu Dhabi Branch 21,GEO0034,UAE,Abu Dhabi,Abu Dhabi,International,Export Office,Branch Manager 21
+BR022,Munich Branch 22,GEO0049,Germany,Bavaria,Munich,International,Export Office,Branch Manager 22
+BR023,Chattogram Branch 23,GEO0039,Bangladesh,Chattogram,Chattogram,International,Export Office,Branch Manager 23
+BR024,Vijayawada Branch 24,GEO0026,India,Andhra Pradesh,Vijayawada,South,Sales Branch,Branch Manager 24
+BR025,Bhavnagar Branch 25,GEO0005,India,Gujarat,Bhavnagar,West,Regional Office,Branch Manager 25
+BR026,Melbourne Branch 26,GEO0052,Australia,Victoria,Melbourne,International,Export Office,Branch Manager 26
+BR027,Munich Branch 27,GEO0049,Germany,Bavaria,Munich,International,Export Office,Branch Manager 27
+BR028,Indore Branch 28,GEO0018,India,Madhya Pradesh,Indore,Central,Sales Branch,Branch Manager 28
+BR029,Jodhpur Branch 29,GEO0010,India,Rajasthan,Jodhpur,North,Regional Office,Branch Manager 29
+BR030,Doha Branch 30,GEO0048,Qatar,Doha,Doha,International,Export Office,Branch Manager 30
+BR031,Gurugram Branch 31,GEO0016,India,Haryana,Gurugram,North,Sales Branch,Branch Manager 31
+BR032,Ranchi Branch 32,GEO0030,India,Jharkhand,Ranchi,East,Sales Branch,Branch Manager 32
+BR033,Chennai Branch 33,GEO0021,India,Tamil Nadu,Chennai,South,Regional Office,Branch Manager 33
+BR034,Kathmandu Branch 34,GEO0042,Nepal,Bagmati,Kathmandu,International,Export Office,Branch Manager 34
+BR035,Guwahati Branch 35,GEO0032,India,Assam,Guwahati,East,Sales Branch,Branch Manager 35
+BR036,Ranchi Branch 36,GEO0030,India,Jharkhand,Ranchi,East,Sales Branch,Branch Manager 36
+BR037,Pune Branch 37,GEO0007,India,Maharashtra,Pune,West,Regional Office,Branch Manager 37
+BR038,Kandy Branch 38,GEO0041,Sri Lanka,Central,Kandy,International,Export Office,Branch Manager 38
+BR039,Ahmedabad Branch 39,GEO0001,India,Gujarat,Ahmedabad,West,Sales Branch,Branch Manager 39
+BR040,Gurugram Branch 40,GEO0016,India,Haryana,Gurugram,North,Sales Branch,Branch Manager 40
+BR041,Vadodara Branch 41,GEO0004,India,Gujarat,Vadodara,West,Regional Office,Branch Manager 41
+BR042,Newark Branch 42,GEO0037,USA,New Jersey,Newark,International,Export Office,Branch Manager 42
+BR043,Abu Dhabi Branch 43,GEO0034,UAE,Abu Dhabi,Abu Dhabi,International,Export Office,Branch Manager 43
+BR044,Dhaka Branch 44,GEO0038,Bangladesh,Dhaka,Dhaka,International,Export Office,Branch Manager 44
+BR045,Jodhpur Branch 45,GEO0010,India,Rajasthan,Jodhpur,North,Regional Office,Branch Manager 45
+BR046,Hyderabad Branch 46,GEO0025,India,Telangana,Hyderabad,South,Sales Branch,Branch Manager 46
+BR047,Amsterdam Branch 47,GEO0050,Netherlands,North Holland,Amsterdam,International,Export Office,Branch Manager 47
+BR048,Raipur Branch 48,GEO0020,India,Chhattisgarh,Raipur,Central,Sales Branch,Branch Manager 48
+BR049,Los Angeles Branch 49,GEO0035,USA,California,Los Angeles,International,Export Office,Branch Manager 49
+BR050,Houston Branch 50,GEO0036,USA,Texas,Houston,International,Export Office,Branch Manager 50

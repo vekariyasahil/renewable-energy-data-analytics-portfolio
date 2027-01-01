@@ -1,0 +1,301 @@
+﻿Distributor_ID,Distributor_Name,Partner_Type,Geography_ID,Country,State,City,Region,Onboarding_Date,Partner_Status,Credit_Term_Days
+DST0001,SunVolt Muscat 001,Distributor,GEO0046,Oman,Muscat,Muscat,International,2025-03-21,Active,45
+DST0002,GreenGrid Udaipur 002,Distributor,GEO0011,India,Rajasthan,Udaipur,North,2022-04-21,Active,60
+DST0003,Shakti Energy Colombo 003,Direct Key Account,GEO0040,Sri Lanka,Western,Colombo,International,2023-04-17,Active,45
+DST0004,EcoRise Hyderabad 004,Dealer,GEO0025,India,Telangana,Hyderabad,South,2023-06-22,Active,30
+DST0005,BrightSolar Riyadh 005,Distributor,GEO0047,Saudi Arabia,Riyadh,Riyadh,International,2022-05-15,Active,30
+DST0006,HelioMax Johannesburg 006,Distributor,GEO0045,South Africa,Gauteng,Johannesburg,International,2022-03-14,Active,45
+DST0007,RayPower Ranchi 007,Direct Key Account,GEO0030,India,Jharkhand,Ranchi,East,2022-12-29,Active,30
+DST0008,NovaSun New Delhi 008,Dealer,GEO0012,India,Delhi,New Delhi,North,2024-07-13,Active,30
+DST0009,SolarBridge Johannesburg 009,Dealer,GEO0045,South Africa,Gauteng,Johannesburg,International,2024-04-15,Active,45
+DST0010,Apex Renewables Johannesburg 010,Distributor,GEO0045,South Africa,Gauteng,Johannesburg,International,2025-01-03,Active,15
+DST0011,SunVolt Guwahati 011,Direct Key Account,GEO0032,India,Assam,Guwahati,East,2022-12-12,Active,15
+DST0012,GreenGrid Jodhpur 012,Dealer,GEO0010,India,Rajasthan,Jodhpur,North,2025-10-31,Active,30
+DST0013,Shakti Energy Noida 013,Distributor,GEO0014,India,Uttar Pradesh,Noida,North,2024-02-21,Active,30
+DST0014,EcoRise Noida 014,Distributor,GEO0014,India,Uttar Pradesh,Noida,North,2023-09-27,Active,45
+DST0015,BrightSolar Vadodara 015,Roter,GEO0004,India,Gujarat,Vadodara,West,2025-04-15,Inactive,45
+DST0016,HelioMax Doha 016,Distributor,GEO0048,Qatar,Doha,Doha,International,2023-11-21,Active,45
+DST0017,RayPower Nagpur 017,Direct Key Account,GEO0008,India,Maharashtra,Nagpur,West,2025-06-29,Active,30
+DST0018,NovaSun Houston 018,Roter,GEO0036,USA,Texas,Houston,International,2025-05-08,Inactive,15
+DST0019,SolarBridge Guwahati 019,Distributor,GEO0032,India,Assam,Guwahati,East,2023-08-22,Active,60
+DST0020,Apex Renewables Bengaluru 020,Distributor,GEO0023,India,Karnataka,Bengaluru,South,2024-04-17,Active,75
+DST0021,SunVolt Chattogram 021,Dealer,GEO0039,Bangladesh,Chattogram,Chattogram,International,2022-04-03,Active,45
+DST0022,GreenGrid Jodhpur 022,Distributor,GEO0010,India,Rajasthan,Jodhpur,North,2024-10-19,Active,75
+DST0023,Shakti Energy Gurugram 023,Distributor,GEO0016,India,Haryana,Gurugram,North,2022-04-22,Active,75
+DST0024,EcoRise Noida 024,Roter,GEO0014,India,Uttar Pradesh,Noida,North,2024-12-03,Active,15
+DST0025,BrightSolar Kolkata 025,Roter,GEO0029,India,West Bengal,Kolkata,East,2024-07-18,Active,15
+DST0026,HelioMax Pokhara 026,Dealer,GEO0043,Nepal,Gandaki,Pokhara,International,2024-02-15,Active,15
+DST0027,RayPower Hyderabad 027,Distributor,GEO0025,India,Telangana,Hyderabad,South,2025-08-01,Active,30
+DST0028,NovaSun Los Angeles 028,Direct Key Account,GEO0035,USA,California,Los Angeles,International,2023-04-12,Active,75
+DST0029,SolarBridge Vijayawada 029,Direct Key Account,GEO0026,India,Andhra Pradesh,Vijayawada,South,2022-08-02,Active,30
+DST0030,Apex Renewables Surat 030,Dealer,GEO0002,India,Gujarat,Surat,West,2022-12-21,Active,30
+DST0031,SunVolt Pune 031,Direct Key Account,GEO0007,India,Maharashtra,Pune,West,2022-03-29,Active,75
+DST0032,GreenGrid Johannesburg 032,Dealer,GEO0045,South Africa,Gauteng,Johannesburg,International,2022-10-08,Active,30
+DST0033,Shakti Energy Kolkata 033,Dealer,GEO0029,India,West Bengal,Kolkata,East,2022-01-29,Active,75
+DST0034,EcoRise Udaipur 034,Distributor,GEO0011,India,Rajasthan,Udaipur,North,2023-09-11,Active,75
+DST0035,BrightSolar Gurugram 035,Dealer,GEO0016,India,Haryana,Gurugram,North,2024-11-15,Active,75
+DST0036,HelioMax Bhavnagar 036,Roter,GEO0005,India,Gujarat,Bhavnagar,West,2023-04-02,Active,15
+DST0037,RayPower Kandy 037,Roter,GEO0041,Sri Lanka,Central,Kandy,International,2024-11-14,Active,60
+DST0038,NovaSun Guwahati 038,Dealer,GEO0032,India,Assam,Guwahati,East,2025-07-15,Inactive,45
+DST0039,SolarBridge Vadodara 039,Dealer,GEO0004,India,Gujarat,Vadodara,West,2023-01-25,Active,30
+DST0040,Apex Renewables Guwahati 040,Distributor,GEO0032,India,Assam,Guwahati,East,2024-08-03,Active,45
+DST0041,SunVolt Johannesburg 041,Distributor,GEO0045,South Africa,Gauteng,Johannesburg,International,2023-11-13,Active,30
+DST0042,GreenGrid Vadodara 042,Distributor,GEO0004,India,Gujarat,Vadodara,West,2024-05-07,Active,60
+DST0043,Shakti Energy New Delhi 043,EPC Partner,GEO0012,India,Delhi,New Delhi,North,2023-05-03,Active,45
+DST0044,EcoRise Bhubaneswar 044,Direct Key Account,GEO0028,India,Odisha,Bhubaneswar,East,2024-08-22,Inactive,15
+DST0045,BrightSolar Kochi 045,Roter,GEO0027,India,Kerala,Kochi,South,2024-04-03,Active,75
+DST0046,HelioMax Indore 046,Dealer,GEO0018,India,Madhya Pradesh,Indore,Central,2022-07-25,Active,15
+DST0047,RayPower Munich 047,Direct Key Account,GEO0049,Germany,Bavaria,Munich,International,2024-07-20,Active,30
+DST0048,NovaSun Noida 048,EPC Partner,GEO0014,India,Uttar Pradesh,Noida,North,2023-10-28,Active,45
+DST0049,SolarBridge Jodhpur 049,Dealer,GEO0010,India,Rajasthan,Jodhpur,North,2023-08-27,Active,75
+DST0050,Apex Renewables Dubai 050,Distributor,GEO0033,UAE,Dubai,Dubai,International,2022-06-21,Active,30
+DST0051,SunVolt Jodhpur 051,Distributor,GEO0010,India,Rajasthan,Jodhpur,North,2022-03-22,Active,15
+DST0052,GreenGrid Ahmedabad 052,Distributor,GEO0001,India,Gujarat,Ahmedabad,West,2024-01-24,Active,75
+DST0053,Shakti Energy Pune 053,Distributor,GEO0007,India,Maharashtra,Pune,West,2025-02-08,Active,60
+DST0054,EcoRise Kandy 054,Dealer,GEO0041,Sri Lanka,Central,Kandy,International,2022-10-28,Active,75
+DST0055,BrightSolar Indore 055,Dealer,GEO0018,India,Madhya Pradesh,Indore,Central,2024-01-16,Active,75
+DST0056,HelioMax Amsterdam 056,Dealer,GEO0050,Netherlands,North Holland,Amsterdam,International,2022-03-11,Active,30
+DST0057,RayPower Vijayawada 057,Dealer,GEO0026,India,Andhra Pradesh,Vijayawada,South,2025-04-30,Active,15
+DST0058,NovaSun Ludhiana 058,Distributor,GEO0017,India,Punjab,Ludhiana,North,2022-09-18,Active,15
+DST0059,SolarBridge Patna 059,Direct Key Account,GEO0031,India,Bihar,Patna,East,2025-01-11,Active,45
+DST0060,Apex Renewables Newark 060,Direct Key Account,GEO0037,USA,New Jersey,Newark,International,2023-02-05,Active,75
+DST0061,SunVolt Coimbatore 061,Dealer,GEO0022,India,Tamil Nadu,Coimbatore,South,2023-04-01,Inactive,30
+DST0062,GreenGrid Mumbai 062,Distributor,GEO0006,India,Maharashtra,Mumbai,West,2023-07-02,Active,75
+DST0063,Shakti Energy Hyderabad 063,Distributor,GEO0025,India,Telangana,Hyderabad,South,2022-03-11,Active,45
+DST0064,EcoRise Newark 064,Direct Key Account,GEO0037,USA,New Jersey,Newark,International,2023-11-25,Active,45
+DST0065,BrightSolar Colombo 065,EPC Partner,GEO0040,Sri Lanka,Western,Colombo,International,2022-08-16,Active,30
+DST0066,HelioMax Pokhara 066,Distributor,GEO0043,Nepal,Gandaki,Pokhara,International,2022-06-22,Active,30
+DST0067,RayPower Munich 067,Distributor,GEO0049,Germany,Bavaria,Munich,International,2025-04-29,Active,45
+DST0068,NovaSun Bhavnagar 068,Roter,GEO0005,India,Gujarat,Bhavnagar,West,2022-08-19,Active,30
+DST0069,SolarBridge Bhavnagar 069,EPC Partner,GEO0005,India,Gujarat,Bhavnagar,West,2023-11-01,Active,60
+DST0070,Apex Renewables Jodhpur 070,Direct Key Account,GEO0010,India,Rajasthan,Jodhpur,North,2024-12-15,Active,60
+DST0071,SunVolt Los Angeles 071,Direct Key Account,GEO0035,USA,California,Los Angeles,International,2024-05-04,Active,45
+DST0072,GreenGrid Pokhara 072,Dealer,GEO0043,Nepal,Gandaki,Pokhara,International,2025-04-16,Active,45
+DST0073,Shakti Energy Pokhara 073,Roter,GEO0043,Nepal,Gandaki,Pokhara,International,2025-09-25,Active,30
+DST0074,EcoRise Los Angeles 074,Roter,GEO0035,USA,California,Los Angeles,International,2024-03-28,Active,45
+DST0075,BrightSolar Pokhara 075,Distributor,GEO0043,Nepal,Gandaki,Pokhara,International,2024-09-08,Active,15
+DST0076,HelioMax Pune 076,Direct Key Account,GEO0007,India,Maharashtra,Pune,West,2025-03-19,Active,75
+DST0077,RayPower Hyderabad 077,Distributor,GEO0025,India,Telangana,Hyderabad,South,2022-10-14,Active,15
+DST0078,NovaSun Munich 078,Distributor,GEO0049,Germany,Bavaria,Munich,International,2023-09-30,Active,75
+DST0079,SolarBridge Kandy 079,Distributor,GEO0041,Sri Lanka,Central,Kandy,International,2022-12-24,Active,15
+DST0080,Apex Renewables Kochi 080,Roter,GEO0027,India,Kerala,Kochi,South,2023-05-22,Active,60
+DST0081,SunVolt Nairobi 081,Dealer,GEO0044,Kenya,Nairobi County,Nairobi,International,2025-03-17,Active,30
+DST0082,GreenGrid Patna 082,Roter,GEO0031,India,Bihar,Patna,East,2023-06-24,Active,30
+DST0083,Shakti Energy Varanasi 083,Roter,GEO0015,India,Uttar Pradesh,Varanasi,North,2022-05-03,Active,30
+DST0084,EcoRise Noida 084,Direct Key Account,GEO0014,India,Uttar Pradesh,Noida,North,2025-02-17,Active,45
+DST0085,BrightSolar Mumbai 085,Direct Key Account,GEO0006,India,Maharashtra,Mumbai,West,2025-07-10,Active,75
+DST0086,HelioMax Mysuru 086,Dealer,GEO0024,India,Karnataka,Mysuru,South,2024-12-06,Active,45
+DST0087,RayPower Coimbatore 087,Dealer,GEO0022,India,Tamil Nadu,Coimbatore,South,2025-08-23,Active,15
+DST0088,NovaSun Melbourne 088,Dealer,GEO0052,Australia,Victoria,Melbourne,International,2023-02-11,Active,30
+DST0089,SolarBridge Pokhara 089,EPC Partner,GEO0043,Nepal,Gandaki,Pokhara,International,2022-09-10,Active,45
+DST0090,Apex Renewables New Delhi 090,Dealer,GEO0012,India,Delhi,New Delhi,North,2024-12-09,Active,15
+DST0091,SunVolt Mysuru 091,Distributor,GEO0024,India,Karnataka,Mysuru,South,2025-08-07,Active,45
+DST0092,GreenGrid Indore 092,Roter,GEO0018,India,Madhya Pradesh,Indore,Central,2025-01-15,Active,75
+DST0093,Shakti Energy Varanasi 093,Distributor,GEO0015,India,Uttar Pradesh,Varanasi,North,2022-05-22,Active,45
+DST0094,EcoRise Johannesburg 094,Distributor,GEO0045,South Africa,Gauteng,Johannesburg,International,2025-09-25,Active,75
+DST0095,BrightSolar Noida 095,Distributor,GEO0014,India,Uttar Pradesh,Noida,North,2023-11-05,Active,75
+DST0096,HelioMax Coimbatore 096,Distributor,GEO0022,India,Tamil Nadu,Coimbatore,South,2023-02-16,Active,15
+DST0097,RayPower Pune 097,Dealer,GEO0007,India,Maharashtra,Pune,West,2022-07-07,Active,15
+DST0098,NovaSun Melbourne 098,Direct Key Account,GEO0052,Australia,Victoria,Melbourne,International,2022-11-30,Active,60
+DST0099,SolarBridge Raipur 099,EPC Partner,GEO0020,India,Chhattisgarh,Raipur,Central,2022-07-08,Active,15
+DST0100,Apex Renewables Nairobi 100,Dealer,GEO0044,Kenya,Nairobi County,Nairobi,International,2022-05-22,Active,15
+DST0101,SunVolt Rajkot 101,Dealer,GEO0003,India,Gujarat,Rajkot,West,2023-09-28,Active,15
+DST0102,GreenGrid Gurugram 102,Direct Key Account,GEO0016,India,Haryana,Gurugram,North,2024-05-11,Active,45
+DST0103,Shakti Energy Lucknow 103,EPC Partner,GEO0013,India,Uttar Pradesh,Lucknow,North,2022-11-15,Active,15
+DST0104,EcoRise Melbourne 104,Dealer,GEO0052,Australia,Victoria,Melbourne,International,2023-08-26,Active,45
+DST0105,BrightSolar Colombo 105,Roter,GEO0040,Sri Lanka,Western,Colombo,International,2023-10-25,Inactive,60
+DST0106,HelioMax Mysuru 106,Roter,GEO0024,India,Karnataka,Mysuru,South,2022-10-01,Active,30
+DST0107,RayPower Muscat 107,Distributor,GEO0046,Oman,Muscat,Muscat,International,2025-02-25,Active,60
+DST0108,NovaSun Lucknow 108,Roter,GEO0013,India,Uttar Pradesh,Lucknow,North,2023-01-19,Active,75
+DST0109,SolarBridge Lucknow 109,Distributor,GEO0013,India,Uttar Pradesh,Lucknow,North,2022-06-19,Active,15
+DST0110,Apex Renewables Bhavnagar 110,Roter,GEO0005,India,Gujarat,Bhavnagar,West,2025-01-27,Active,45
+DST0111,SunVolt Gurugram 111,Distributor,GEO0016,India,Haryana,Gurugram,North,2022-07-05,Active,15
+DST0112,GreenGrid Raipur 112,Roter,GEO0020,India,Chhattisgarh,Raipur,Central,2022-02-21,Active,45
+DST0113,Shakti Energy Chennai 113,Distributor,GEO0021,India,Tamil Nadu,Chennai,South,2022-11-03,Active,30
+DST0114,EcoRise Riyadh 114,EPC Partner,GEO0047,Saudi Arabia,Riyadh,Riyadh,International,2024-12-10,Active,15
+DST0115,BrightSolar Munich 115,Direct Key Account,GEO0049,Germany,Bavaria,Munich,International,2023-03-11,Active,60
+DST0116,HelioMax Bengaluru 116,Distributor,GEO0023,India,Karnataka,Bengaluru,South,2022-09-21,Inactive,75
+DST0117,RayPower Varanasi 117,EPC Partner,GEO0015,India,Uttar Pradesh,Varanasi,North,2024-09-01,Active,15
+DST0118,NovaSun Jaipur 118,EPC Partner,GEO0009,India,Rajasthan,Jaipur,North,2024-02-16,Active,30
+DST0119,SolarBridge Kandy 119,Distributor,GEO0041,Sri Lanka,Central,Kandy,International,2024-10-24,Active,45
+DST0120,Apex Renewables Ludhiana 120,Distributor,GEO0017,India,Punjab,Ludhiana,North,2023-06-16,Active,60
+DST0121,SunVolt Noida 121,Roter,GEO0014,India,Uttar Pradesh,Noida,North,2024-11-01,Active,60
+DST0122,GreenGrid Vijayawada 122,Distributor,GEO0026,India,Andhra Pradesh,Vijayawada,South,2022-06-09,Active,75
+DST0123,Shakti Energy Indore 123,Distributor,GEO0018,India,Madhya Pradesh,Indore,Central,2025-02-07,Inactive,45
+DST0124,EcoRise Surat 124,Distributor,GEO0002,India,Gujarat,Surat,West,2022-07-13,Active,75
+DST0125,BrightSolar Houston 125,Dealer,GEO0036,USA,Texas,Houston,International,2024-06-13,Active,15
+DST0126,HelioMax Amsterdam 126,EPC Partner,GEO0050,Netherlands,North Holland,Amsterdam,International,2023-08-24,Active,30
+DST0127,RayPower Munich 127,Dealer,GEO0049,Germany,Bavaria,Munich,International,2023-12-14,Active,30
+DST0128,NovaSun Vadodara 128,Direct Key Account,GEO0004,India,Gujarat,Vadodara,West,2023-05-24,Active,15
+DST0129,SolarBridge Johannesburg 129,EPC Partner,GEO0045,South Africa,Gauteng,Johannesburg,International,2023-02-28,Active,15
+DST0130,Apex Renewables Amsterdam 130,Dealer,GEO0050,Netherlands,North Holland,Amsterdam,International,2025-04-07,Active,45
+DST0131,SunVolt Doha 131,Dealer,GEO0048,Qatar,Doha,Doha,International,2025-09-09,Inactive,60
+DST0132,GreenGrid Munich 132,Roter,GEO0049,Germany,Bavaria,Munich,International,2024-10-29,Active,45
+DST0133,Shakti Energy Muscat 133,Distributor,GEO0046,Oman,Muscat,Muscat,International,2022-09-19,Active,30
+DST0134,EcoRise Munich 134,Direct Key Account,GEO0049,Germany,Bavaria,Munich,International,2023-05-27,Active,75
+DST0135,BrightSolar Coimbatore 135,Distributor,GEO0022,India,Tamil Nadu,Coimbatore,South,2025-10-24,Active,75
+DST0136,HelioMax Rajkot 136,Roter,GEO0003,India,Gujarat,Rajkot,West,2025-08-04,Active,45
+DST0137,RayPower Muscat 137,Distributor,GEO0046,Oman,Muscat,Muscat,International,2023-12-18,Active,75
+DST0138,NovaSun Coimbatore 138,Dealer,GEO0022,India,Tamil Nadu,Coimbatore,South,2025-10-07,Active,15
+DST0139,SolarBridge Amsterdam 139,Distributor,GEO0050,Netherlands,North Holland,Amsterdam,International,2023-09-27,Active,75
+DST0140,Apex Renewables Patna 140,Dealer,GEO0031,India,Bihar,Patna,East,2023-01-04,Inactive,60
+DST0141,SunVolt Pune 141,EPC Partner,GEO0007,India,Maharashtra,Pune,West,2022-06-13,Active,75
+DST0142,GreenGrid Bhubaneswar 142,Roter,GEO0028,India,Odisha,Bhubaneswar,East,2023-10-15,Active,60
+DST0143,Shakti Energy Vadodara 143,Distributor,GEO0004,India,Gujarat,Vadodara,West,2023-05-15,Active,30
+DST0144,EcoRise Mysuru 144,Direct Key Account,GEO0024,India,Karnataka,Mysuru,South,2022-08-08,Inactive,15
+DST0145,BrightSolar Jaipur 145,Dealer,GEO0009,India,Rajasthan,Jaipur,North,2025-03-10,Active,60
+DST0146,HelioMax Guwahati 146,Distributor,GEO0032,India,Assam,Guwahati,East,2023-06-15,Active,15
+DST0147,RayPower Kandy 147,Distributor,GEO0041,Sri Lanka,Central,Kandy,International,2022-01-13,Active,15
+DST0148,NovaSun Houston 148,Roter,GEO0036,USA,Texas,Houston,International,2023-12-25,Inactive,30
+DST0149,SolarBridge Kochi 149,Roter,GEO0027,India,Kerala,Kochi,South,2025-09-21,Active,30
+DST0150,Apex Renewables Indore 150,Distributor,GEO0018,India,Madhya Pradesh,Indore,Central,2025-06-09,Active,60
+DST0151,SunVolt Coimbatore 151,Roter,GEO0022,India,Tamil Nadu,Coimbatore,South,2022-11-24,Active,30
+DST0152,GreenGrid Kathmandu 152,Dealer,GEO0042,Nepal,Bagmati,Kathmandu,International,2022-12-21,Active,75
+DST0153,Shakti Energy Hyderabad 153,Distributor,GEO0025,India,Telangana,Hyderabad,South,2023-03-13,Active,60
+DST0154,EcoRise Hyderabad 154,Dealer,GEO0025,India,Telangana,Hyderabad,South,2023-09-12,Active,60
+DST0155,BrightSolar Bhavnagar 155,Distributor,GEO0005,India,Gujarat,Bhavnagar,West,2022-12-12,Active,15
+DST0156,HelioMax Surat 156,EPC Partner,GEO0002,India,Gujarat,Surat,West,2023-05-14,Active,15
+DST0157,RayPower Jodhpur 157,Roter,GEO0010,India,Rajasthan,Jodhpur,North,2025-04-20,Active,60
+DST0158,NovaSun Rajkot 158,Roter,GEO0003,India,Gujarat,Rajkot,West,2024-05-28,Active,15
+DST0159,SolarBridge Muscat 159,Direct Key Account,GEO0046,Oman,Muscat,Muscat,International,2023-11-24,Active,30
+DST0160,Apex Renewables Bhavnagar 160,Roter,GEO0005,India,Gujarat,Bhavnagar,West,2023-11-26,Active,75
+DST0161,SunVolt Udaipur 161,Dealer,GEO0011,India,Rajasthan,Udaipur,North,2022-03-15,Active,45
+DST0162,GreenGrid Riyadh 162,Dealer,GEO0047,Saudi Arabia,Riyadh,Riyadh,International,2023-05-27,Active,60
+DST0163,Shakti Energy Kochi 163,Roter,GEO0027,India,Kerala,Kochi,South,2022-11-21,Active,60
+DST0164,EcoRise Kathmandu 164,Dealer,GEO0042,Nepal,Bagmati,Kathmandu,International,2025-08-11,Active,75
+DST0165,BrightSolar Mumbai 165,Direct Key Account,GEO0006,India,Maharashtra,Mumbai,West,2022-03-22,Active,30
+DST0166,HelioMax Ranchi 166,Distributor,GEO0030,India,Jharkhand,Ranchi,East,2025-04-06,Active,60
+DST0167,RayPower Kochi 167,Roter,GEO0027,India,Kerala,Kochi,South,2022-10-08,Active,45
+DST0168,NovaSun Kandy 168,Distributor,GEO0041,Sri Lanka,Central,Kandy,International,2023-05-12,Active,15
+DST0169,SolarBridge Kathmandu 169,Direct Key Account,GEO0042,Nepal,Bagmati,Kathmandu,International,2022-06-26,Active,60
+DST0170,Apex Renewables Pune 170,Distributor,GEO0007,India,Maharashtra,Pune,West,2025-04-23,Active,75
+DST0171,SunVolt Newark 171,Distributor,GEO0037,USA,New Jersey,Newark,International,2022-02-27,Active,15
+DST0172,GreenGrid Pune 172,Dealer,GEO0007,India,Maharashtra,Pune,West,2024-02-13,Active,75
+DST0173,Shakti Energy Bhavnagar 173,Dealer,GEO0005,India,Gujarat,Bhavnagar,West,2022-12-15,Active,60
+DST0174,EcoRise Riyadh 174,Dealer,GEO0047,Saudi Arabia,Riyadh,Riyadh,International,2025-04-04,Active,60
+DST0175,BrightSolar Riyadh 175,Distributor,GEO0047,Saudi Arabia,Riyadh,Riyadh,International,2024-05-26,Inactive,60
+DST0176,HelioMax Melbourne 176,Distributor,GEO0052,Australia,Victoria,Melbourne,International,2023-09-19,Active,15
+DST0177,RayPower Bengaluru 177,Dealer,GEO0023,India,Karnataka,Bengaluru,South,2022-04-06,Active,60
+DST0178,NovaSun Jaipur 178,Distributor,GEO0009,India,Rajasthan,Jaipur,North,2022-01-31,Active,30
+DST0179,SolarBridge Ahmedabad 179,Dealer,GEO0001,India,Gujarat,Ahmedabad,West,2024-11-20,Active,45
+DST0180,Apex Renewables Abu Dhabi 180,Distributor,GEO0034,UAE,Abu Dhabi,Abu Dhabi,International,2025-06-04,Active,45
+DST0181,SunVolt Ranchi 181,EPC Partner,GEO0030,India,Jharkhand,Ranchi,East,2025-05-19,Active,30
+DST0182,GreenGrid Ahmedabad 182,Roter,GEO0001,India,Gujarat,Ahmedabad,West,2025-09-12,Active,60
+DST0183,Shakti Energy Vijayawada 183,Direct Key Account,GEO0026,India,Andhra Pradesh,Vijayawada,South,2022-09-28,Active,15
+DST0184,EcoRise Newark 184,Distributor,GEO0037,USA,New Jersey,Newark,International,2022-03-20,Active,75
+DST0185,BrightSolar Doha 185,EPC Partner,GEO0048,Qatar,Doha,Doha,International,2022-06-01,Inactive,30
+DST0186,HelioMax Abu Dhabi 186,Distributor,GEO0034,UAE,Abu Dhabi,Abu Dhabi,International,2024-04-04,Active,60
+DST0187,RayPower Dubai 187,Distributor,GEO0033,UAE,Dubai,Dubai,International,2025-10-16,Active,30
+DST0188,NovaSun Lucknow 188,Dealer,GEO0013,India,Uttar Pradesh,Lucknow,North,2023-02-19,Active,45
+DST0189,SolarBridge Noida 189,Direct Key Account,GEO0014,India,Uttar Pradesh,Noida,North,2023-10-25,Inactive,60
+DST0190,Apex Renewables Ahmedabad 190,Direct Key Account,GEO0001,India,Gujarat,Ahmedabad,West,2022-12-26,Inactive,75
+DST0191,SunVolt Amsterdam 191,Roter,GEO0050,Netherlands,North Holland,Amsterdam,International,2023-09-26,Active,15
+DST0192,GreenGrid Abu Dhabi 192,Direct Key Account,GEO0034,UAE,Abu Dhabi,Abu Dhabi,International,2025-07-01,Active,60
+DST0193,Shakti Energy New Delhi 193,Dealer,GEO0012,India,Delhi,New Delhi,North,2025-01-08,Active,15
+DST0194,EcoRise Varanasi 194,Dealer,GEO0015,India,Uttar Pradesh,Varanasi,North,2023-10-08,Active,30
+DST0195,BrightSolar Ranchi 195,Distributor,GEO0030,India,Jharkhand,Ranchi,East,2022-03-19,Active,75
+DST0196,HelioMax Sydney 196,Roter,GEO0051,Australia,New South Wales,Sydney,International,2022-02-24,Active,75
+DST0197,RayPower Ranchi 197,Distributor,GEO0030,India,Jharkhand,Ranchi,East,2025-06-11,Active,60
+DST0198,NovaSun Raipur 198,Distributor,GEO0020,India,Chhattisgarh,Raipur,Central,2024-05-15,Active,30
+DST0199,SolarBridge Jaipur 199,EPC Partner,GEO0009,India,Rajasthan,Jaipur,North,2022-09-13,Active,75
+DST0200,Apex Renewables Doha 200,Dealer,GEO0048,Qatar,Doha,Doha,International,2025-01-04,Active,60
+DST0201,SunVolt Gurugram 201,Dealer,GEO0016,India,Haryana,Gurugram,North,2022-09-17,Active,30
+DST0202,GreenGrid Colombo 202,Direct Key Account,GEO0040,Sri Lanka,Western,Colombo,International,2025-04-24,Active,45
+DST0203,Shakti Energy Jodhpur 203,Distributor,GEO0010,India,Rajasthan,Jodhpur,North,2025-06-05,Active,45
+DST0204,EcoRise Dubai 204,Distributor,GEO0033,UAE,Dubai,Dubai,International,2022-03-08,Active,45
+DST0205,BrightSolar Sydney 205,Dealer,GEO0051,Australia,New South Wales,Sydney,International,2024-02-09,Active,15
+DST0206,HelioMax Sydney 206,Dealer,GEO0051,Australia,New South Wales,Sydney,International,2022-04-03,Active,15
+DST0207,RayPower Jaipur 207,Roter,GEO0009,India,Rajasthan,Jaipur,North,2022-06-15,Active,15
+DST0208,NovaSun Udaipur 208,Dealer,GEO0011,India,Rajasthan,Udaipur,North,2022-06-16,Active,60
+DST0209,SolarBridge Bhubaneswar 209,Dealer,GEO0028,India,Odisha,Bhubaneswar,East,2023-08-28,Active,75
+DST0210,Apex Renewables Mysuru 210,Roter,GEO0024,India,Karnataka,Mysuru,South,2022-11-10,Active,75
+DST0211,SunVolt Bengaluru 211,Roter,GEO0023,India,Karnataka,Bengaluru,South,2023-04-23,Active,45
+DST0212,GreenGrid Pune 212,Distributor,GEO0007,India,Maharashtra,Pune,West,2025-07-03,Active,75
+DST0213,Shakti Energy Johannesburg 213,Distributor,GEO0045,South Africa,Gauteng,Johannesburg,International,2023-07-28,Active,45
+DST0214,EcoRise Kolkata 214,Dealer,GEO0029,India,West Bengal,Kolkata,East,2022-12-06,Active,75
+DST0215,BrightSolar Newark 215,Roter,GEO0037,USA,New Jersey,Newark,International,2024-03-29,Active,60
+DST0216,HelioMax Jaipur 216,Dealer,GEO0009,India,Rajasthan,Jaipur,North,2024-01-22,Active,45
+DST0217,RayPower Nairobi 217,Dealer,GEO0044,Kenya,Nairobi County,Nairobi,International,2023-12-12,Active,30
+DST0218,NovaSun Mysuru 218,Direct Key Account,GEO0024,India,Karnataka,Mysuru,South,2022-02-19,Active,30
+DST0219,SolarBridge Coimbatore 219,Roter,GEO0022,India,Tamil Nadu,Coimbatore,South,2023-09-08,Active,30
+DST0220,Apex Renewables Ahmedabad 220,Roter,GEO0001,India,Gujarat,Ahmedabad,West,2025-08-26,Active,45
+DST0221,SunVolt Amsterdam 221,Dealer,GEO0050,Netherlands,North Holland,Amsterdam,International,2022-02-01,Active,45
+DST0222,GreenGrid Abu Dhabi 222,Distributor,GEO0034,UAE,Abu Dhabi,Abu Dhabi,International,2022-03-10,Active,30
+DST0223,Shakti Energy Mumbai 223,EPC Partner,GEO0006,India,Maharashtra,Mumbai,West,2024-10-06,Active,75
+DST0224,EcoRise Gurugram 224,Distributor,GEO0016,India,Haryana,Gurugram,North,2023-06-20,Active,15
+DST0225,BrightSolar Chennai 225,Distributor,GEO0021,India,Tamil Nadu,Chennai,South,2022-02-26,Active,15
+DST0226,HelioMax Kathmandu 226,Dealer,GEO0042,Nepal,Bagmati,Kathmandu,International,2025-07-13,Active,30
+DST0227,RayPower Dubai 227,EPC Partner,GEO0033,UAE,Dubai,Dubai,International,2022-06-20,Active,30
+DST0228,NovaSun Newark 228,Dealer,GEO0037,USA,New Jersey,Newark,International,2024-01-08,Active,60
+DST0229,SolarBridge Bhopal 229,Distributor,GEO0019,India,Madhya Pradesh,Bhopal,Central,2023-11-09,Active,15
+DST0230,Apex Renewables Vijayawada 230,Distributor,GEO0026,India,Andhra Pradesh,Vijayawada,South,2022-12-27,Active,45
+DST0231,SunVolt Indore 231,Distributor,GEO0018,India,Madhya Pradesh,Indore,Central,2023-05-04,Active,15
+DST0232,GreenGrid Newark 232,Direct Key Account,GEO0037,USA,New Jersey,Newark,International,2022-04-05,Active,15
+DST0233,Shakti Energy Nairobi 233,Roter,GEO0044,Kenya,Nairobi County,Nairobi,International,2024-05-17,Inactive,15
+DST0234,EcoRise Sydney 234,Roter,GEO0051,Australia,New South Wales,Sydney,International,2025-01-13,Active,45
+DST0235,BrightSolar Bhavnagar 235,Distributor,GEO0005,India,Gujarat,Bhavnagar,West,2025-04-11,Active,45
+DST0236,HelioMax Ahmedabad 236,Distributor,GEO0001,India,Gujarat,Ahmedabad,West,2023-11-30,Active,60
+DST0237,RayPower Colombo 237,Distributor,GEO0040,Sri Lanka,Western,Colombo,International,2022-08-31,Active,75
+DST0238,NovaSun Abu Dhabi 238,Direct Key Account,GEO0034,UAE,Abu Dhabi,Abu Dhabi,International,2022-06-14,Active,15
+DST0239,SolarBridge Nagpur 239,Roter,GEO0008,India,Maharashtra,Nagpur,West,2022-12-08,Active,15
+DST0240,Apex Renewables New Delhi 240,Distributor,GEO0012,India,Delhi,New Delhi,North,2022-05-13,Inactive,15
+DST0241,SunVolt Varanasi 241,Distributor,GEO0015,India,Uttar Pradesh,Varanasi,North,2022-10-12,Inactive,75
+DST0242,GreenGrid Ranchi 242,Direct Key Account,GEO0030,India,Jharkhand,Ranchi,East,2024-05-08,Active,15
+DST0243,Shakti Energy Raipur 243,Distributor,GEO0020,India,Chhattisgarh,Raipur,Central,2022-12-05,Active,45
+DST0244,EcoRise Bengaluru 244,Roter,GEO0023,India,Karnataka,Bengaluru,South,2022-11-05,Active,45
+DST0245,BrightSolar Chattogram 245,EPC Partner,GEO0039,Bangladesh,Chattogram,Chattogram,International,2025-09-16,Active,45
+DST0246,HelioMax Munich 246,Direct Key Account,GEO0049,Germany,Bavaria,Munich,International,2023-04-01,Active,45
+DST0247,RayPower Patna 247,Dealer,GEO0031,India,Bihar,Patna,East,2025-10-27,Active,45
+DST0248,NovaSun Patna 248,Dealer,GEO0031,India,Bihar,Patna,East,2022-02-22,Active,30
+DST0249,SolarBridge Mysuru 249,Roter,GEO0024,India,Karnataka,Mysuru,South,2024-01-29,Active,75
+DST0250,Apex Renewables Coimbatore 250,Distributor,GEO0022,India,Tamil Nadu,Coimbatore,South,2024-10-31,Active,75
+DST0251,SunVolt Johannesburg 251,Dealer,GEO0045,South Africa,Gauteng,Johannesburg,International,2024-03-07,Active,75
+DST0252,GreenGrid Mysuru 252,Distributor,GEO0024,India,Karnataka,Mysuru,South,2022-02-15,Active,75
+DST0253,Shakti Energy Chattogram 253,Distributor,GEO0039,Bangladesh,Chattogram,Chattogram,International,2025-06-30,Active,15
+DST0254,EcoRise Munich 254,Direct Key Account,GEO0049,Germany,Bavaria,Munich,International,2025-07-12,Active,15
+DST0255,BrightSolar Los Angeles 255,Dealer,GEO0035,USA,California,Los Angeles,International,2024-12-23,Active,30
+DST0256,HelioMax Sydney 256,Dealer,GEO0051,Australia,New South Wales,Sydney,International,2023-10-19,Inactive,75
+DST0257,RayPower Guwahati 257,Distributor,GEO0032,India,Assam,Guwahati,East,2023-09-07,Active,15
+DST0258,NovaSun Mumbai 258,Dealer,GEO0006,India,Maharashtra,Mumbai,West,2022-01-05,Active,30
+DST0259,SolarBridge Indore 259,Distributor,GEO0018,India,Madhya Pradesh,Indore,Central,2022-09-03,Active,15
+DST0260,Apex Renewables Nairobi 260,Roter,GEO0044,Kenya,Nairobi County,Nairobi,International,2024-07-07,Active,45
+DST0261,SunVolt Bengaluru 261,Dealer,GEO0023,India,Karnataka,Bengaluru,South,2025-08-02,Active,60
+DST0262,GreenGrid Nairobi 262,EPC Partner,GEO0044,Kenya,Nairobi County,Nairobi,International,2025-05-16,Active,30
+DST0263,Shakti Energy Indore 263,Distributor,GEO0018,India,Madhya Pradesh,Indore,Central,2024-02-02,Active,75
+DST0264,EcoRise Vadodara 264,EPC Partner,GEO0004,India,Gujarat,Vadodara,West,2024-06-02,Active,30
+DST0265,BrightSolar Ahmedabad 265,Dealer,GEO0001,India,Gujarat,Ahmedabad,West,2024-11-21,Active,60
+DST0266,HelioMax Pokhara 266,Roter,GEO0043,Nepal,Gandaki,Pokhara,International,2022-09-15,Active,75
+DST0267,RayPower Johannesburg 267,Direct Key Account,GEO0045,South Africa,Gauteng,Johannesburg,International,2023-12-14,Active,30
+DST0268,NovaSun Muscat 268,Direct Key Account,GEO0046,Oman,Muscat,Muscat,International,2025-08-23,Active,15
+DST0269,SolarBridge Nagpur 269,Dealer,GEO0008,India,Maharashtra,Nagpur,West,2024-11-27,Active,30
+DST0270,Apex Renewables Patna 270,Dealer,GEO0031,India,Bihar,Patna,East,2023-07-22,Active,45
+DST0271,SunVolt Pune 271,Distributor,GEO0007,India,Maharashtra,Pune,West,2023-06-09,Active,45
+DST0272,GreenGrid Nagpur 272,Distributor,GEO0008,India,Maharashtra,Nagpur,West,2022-06-12,Active,60
+DST0273,Shakti Energy Kathmandu 273,Distributor,GEO0042,Nepal,Bagmati,Kathmandu,International,2025-06-30,Active,15
+DST0274,EcoRise Kandy 274,EPC Partner,GEO0041,Sri Lanka,Central,Kandy,International,2023-10-02,Active,30
+DST0275,BrightSolar Indore 275,Distributor,GEO0018,India,Madhya Pradesh,Indore,Central,2023-12-18,Active,60
+DST0276,HelioMax Riyadh 276,Distributor,GEO0047,Saudi Arabia,Riyadh,Riyadh,International,2022-10-24,Active,75
+DST0277,RayPower Kandy 277,EPC Partner,GEO0041,Sri Lanka,Central,Kandy,International,2022-09-05,Inactive,15
+DST0278,NovaSun Pune 278,Roter,GEO0007,India,Maharashtra,Pune,West,2024-05-09,Active,75
+DST0279,SolarBridge Kathmandu 279,Dealer,GEO0042,Nepal,Bagmati,Kathmandu,International,2024-12-25,Active,15
+DST0280,Apex Renewables Kolkata 280,Distributor,GEO0029,India,West Bengal,Kolkata,East,2022-03-04,Active,15
+DST0281,SunVolt Vijayawada 281,Direct Key Account,GEO0026,India,Andhra Pradesh,Vijayawada,South,2025-04-30,Active,75
+DST0282,GreenGrid Colombo 282,Distributor,GEO0040,Sri Lanka,Western,Colombo,International,2023-10-17,Active,60
+DST0283,Shakti Energy Munich 283,Distributor,GEO0049,Germany,Bavaria,Munich,International,2024-07-30,Active,15
+DST0284,EcoRise Jodhpur 284,EPC Partner,GEO0010,India,Rajasthan,Jodhpur,North,2024-07-06,Active,75
+DST0285,BrightSolar Vadodara 285,Direct Key Account,GEO0004,India,Gujarat,Vadodara,West,2023-03-14,Active,30
+DST0286,HelioMax Jodhpur 286,Distributor,GEO0010,India,Rajasthan,Jodhpur,North,2023-03-13,Inactive,45
+DST0287,RayPower Riyadh 287,Dealer,GEO0047,Saudi Arabia,Riyadh,Riyadh,International,2025-06-17,Active,30
+DST0288,NovaSun Vadodara 288,EPC Partner,GEO0004,India,Gujarat,Vadodara,West,2024-05-14,Active,75
+DST0289,SolarBridge Varanasi 289,Dealer,GEO0015,India,Uttar Pradesh,Varanasi,North,2025-07-11,Active,15
+DST0290,Apex Renewables New Delhi 290,Distributor,GEO0012,India,Delhi,New Delhi,North,2023-03-11,Active,75
+DST0291,SunVolt Chennai 291,Roter,GEO0021,India,Tamil Nadu,Chennai,South,2022-12-18,Active,15
+DST0292,GreenGrid Gurugram 292,EPC Partner,GEO0016,India,Haryana,Gurugram,North,2023-12-04,Active,75
+DST0293,Shakti Energy Varanasi 293,Dealer,GEO0015,India,Uttar Pradesh,Varanasi,North,2024-05-30,Inactive,15
+DST0294,EcoRise Abu Dhabi 294,EPC Partner,GEO0034,UAE,Abu Dhabi,Abu Dhabi,International,2024-05-26,Active,15
+DST0295,BrightSolar New Delhi 295,Distributor,GEO0012,India,Delhi,New Delhi,North,2022-11-27,Active,15
+DST0296,HelioMax Kolkata 296,Dealer,GEO0029,India,West Bengal,Kolkata,East,2025-06-10,Active,45
+DST0297,RayPower Raipur 297,Distributor,GEO0020,India,Chhattisgarh,Raipur,Central,2025-09-06,Active,45
+DST0298,NovaSun Guwahati 298,Direct Key Account,GEO0032,India,Assam,Guwahati,East,2024-06-02,Active,30
+DST0299,SolarBridge Kathmandu 299,Distributor,GEO0042,Nepal,Bagmati,Kathmandu,International,2024-01-05,Active,30
+DST0300,Apex Renewables Jodhpur 300,Distributor,GEO0010,India,Rajasthan,Jodhpur,North,2023-06-11,Active,30

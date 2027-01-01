@@ -1,0 +1,16 @@
+﻿Machine_ID,Machine_Name,Machine_Type,Production_Line_ID,Machine_Status
+MCH001,Stringer 1,Stringer,LINE01,Active
+MCH002,Laminator 1,Laminator,LINE01,Active
+MCH003,EL Tester 1,EL Tester,LINE01,Active
+MCH004,Framing 1,Framing,LINE02,Active
+MCH005,Junction Box 1,Junction Box,LINE02,Active
+MCH006,Stringer 2,Stringer,LINE02,Active
+MCH007,Laminator 2,Laminator,LINE03,Active
+MCH008,EL Tester 2,EL Tester,LINE03,Active
+MCH009,Framing 2,Framing,LINE03,Active
+MCH010,Junction Box 2,Junction Box,LINE04,Active
+MCH011,Stringer 3,Stringer,LINE04,Active
+MCH012,Laminator 3,Laminator,LINE04,Active
+MCH013,EL Tester 3,EL Tester,LINE05,Active
+MCH014,Framing 3,Framing,LINE05,Active
+MCH015,Junction Box 3,Junction Box,LINE05,Active

@@ -1,0 +1,14 @@
+﻿Dashboard_Section,Fields_or_Measures,Recommended_Visual
+KPI Cards,Total Revenue; Gross Profit; EBITDA; Net Profit; Net Profit Margin; Operating Cash Flow,6 Cards
+Revenue & Net Profit Trend,Month_Start; Total Revenue; Net Profit,Line chart
+Department Profit Contribution,Department_Name; Department_Contribution_INR,Bar chart from Fact_Department_Performance; allocation is management allocation
+Revenue by Product,Product_Name; Total Revenue,Donut/bar
+Production Performance,Actual Production MW; Planned Production MW; Avg Rejection Rate; Capacity Utilization,Cards and combo chart
+Sales Performance,Total Revenue; Total Sales Volume MW; Customer_Type,Cards and stacked bar
+Purchase & Inventory,Purchase Value; Inventory Value; Inventory Turns,Cards and line/bar
+Working Capital,Receivables; Inventory Value; Payables; Net Working Capital,Waterfall/clustered bar
+Cash Flow,Operating Cash Flow; Investing Cash Flow; Financing Cash Flow; Net Cash Flow,Waterfall
+Budget vs Actual,Total Revenue; Revenue Budget; Cost Budget,Clustered columns and variance cards
+Forecast & Planning,Revenue Forecast; Cost Forecast; Forecast Profit; Scenario_Name,Scenario comparison line chart
+Insights & Alerts,Net Profit Margin; Avg Rejection Rate; Capacity Utilization; Receivable Days; Inventory Turns; Budget Revenue Variance %,Conditional formatting/table
+Slicers,Financial_Year; Product_Name; Region; Plant_Name; Branch_Name; Customer_Type,Slicers; sync across pages

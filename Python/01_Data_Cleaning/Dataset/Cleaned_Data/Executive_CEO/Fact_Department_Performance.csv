@@ -1,0 +1,73 @@
+﻿Department_Period_ID,Month_Start,Department_Name,Allocated_Revenue_INR,Allocated_Cost_INR,Department_Contribution_INR,Allocation_Note,Department_ID
+DP0001,2024-01-01,Sales,1487847000.0,983757967.4999999,504089032.5000004,Management allocation; not statutory segment profit,D001
+DP0002,2024-01-01,Production,1132057500.0,1349153784.0,-217096284.0,Management allocation; not statutory segment profit,D002
+DP0003,2024-01-01,Purchase & Inventory,614545500.0000001,477825298.5000001,136720201.5000001,Management allocation; not statutory segment profit,D003
+DP0004,2024-02-01,Sales,1448171080.0,957524421.7,490646658.3000002,Management allocation; not statutory segment profit,D001
+DP0005,2024-02-01,Production,1101869300.0,1313176349.76,-211307049.7600002,Management allocation; not statutory segment profit,D002
+DP0006,2024-02-01,Purchase & Inventory,598157620.0000001,465083290.5400001,133074329.46,Management allocation; not statutory segment profit,D003
+DP0007,2024-03-01,Sales,1547360880.0,1023108286.2,524252593.8000004,Management allocation; not statutory segment profit,D001
+DP0008,2024-03-01,Production,1177339800.0,1403119935.36,-225780135.3599999,Management allocation; not statutory segment profit,D002
+DP0009,2024-03-01,Purchase & Inventory,639127320.0000002,496938310.4400001,142189009.5600001,Management allocation; not statutory segment profit,D003
+DP0010,2024-04-01,Sales,1587036800.0,1049341832.0,537694968.0000004,Management allocation; not statutory segment profit,D001
+DP0011,2024-04-01,Production,1207528000.0,1439097369.6,-231569369.5999999,Management allocation; not statutory segment profit,D002
+DP0012,2024-04-01,Purchase & Inventory,655515200.0000002,509680318.4000001,145834881.6000001,Management allocation; not statutory segment profit,D003
+DP0013,2024-05-01,Sales,1626712720.0,1075575377.8,551137342.2000003,Management allocation; not statutory segment profit,D001
+DP0014,2024-05-01,Production,1237716200.0,1475074803.84,-237358603.8399999,Management allocation; not statutory segment profit,D002
+DP0015,2024-05-01,Purchase & Inventory,671903080.0000002,522422326.3600001,149480753.6400001,Management allocation; not statutory segment profit,D003
+DP0016,2024-06-01,Sales,1646550680.000001,1088692150.7,557858529.3000004,Management allocation; not statutory segment profit,D001
+DP0017,2024-06-01,Production,1252810300.0,1493063520.960001,-240253220.96,Management allocation; not statutory segment profit,D002
+DP0018,2024-06-01,Purchase & Inventory,680097020.0000002,528793330.3400002,151303689.66,Management allocation; not statutory segment profit,D003
+DP0019,2024-07-01,Sales,1666388640.0,1101808923.6,564579716.4000003,Management allocation; not statutory segment profit,D001
+DP0020,2024-07-01,Production,1267904400.0,1511052238.08,-243147838.0799999,Management allocation; not statutory segment profit,D002
+DP0021,2024-07-01,Purchase & Inventory,688290960.0000002,535164334.3200001,153126625.6800001,Management allocation; not statutory segment profit,D003
+DP0022,2024-08-01,Sales,1686226600.000001,1114925696.5,571300903.5000005,Management allocation; not statutory segment profit,D001
+DP0023,2024-08-01,Production,1282998500.0,1529040955.2,-246042455.1999998,Management allocation; not statutory segment profit,D002
+DP0024,2024-08-01,Purchase & Inventory,696484900.0000002,541535338.3000002,154949561.7,Management allocation; not statutory segment profit,D003
+DP0025,2024-09-01,Sales,1725902520.0,1141159242.3,584743277.7000003,Management allocation; not statutory segment profit,D001
+DP0026,2024-09-01,Production,1313186700.0,1565018389.44,-251831689.4399998,Management allocation; not statutory segment profit,D002
+DP0027,2024-09-01,Purchase & Inventory,712872780.0000002,554277346.2600001,158595433.7400001,Management allocation; not statutory segment profit,D003
+DP0028,2024-10-01,Sales,1765578440.0,1167392788.1,598185651.9000003,Management allocation; not statutory segment profit,D001
+DP0029,2024-10-01,Production,1343374900.0,1600995823.68,-257620923.6799998,Management allocation; not statutory segment profit,D002
+DP0030,2024-10-01,Purchase & Inventory,729260660.0000002,567019354.2200001,162241305.7800001,Management allocation; not statutory segment profit,D003
+DP0031,2024-11-01,Sales,1805254360.0,1193626333.9,611628026.1000004,Management allocation; not statutory segment profit,D001
+DP0032,2024-11-01,Production,1373563100.0,1636973257.92,-263410157.9199998,Management allocation; not statutory segment profit,D002
+DP0033,2024-11-01,Purchase & Inventory,745648540.0000002,579761362.1800001,165887177.8200002,Management allocation; not statutory segment profit,D003
+DP0034,2024-12-01,Sales,1844930280.0,1219859879.7,625070400.3000004,Management allocation; not statutory segment profit,D001
+DP0035,2024-12-01,Production,1403751300.0,1672950692.16,-269199392.1599998,Management allocation; not statutory segment profit,D002
+DP0036,2024-12-01,Purchase & Inventory,762036420.0000002,592503370.1400001,169533049.8600001,Management allocation; not statutory segment profit,D003
+DP0037,2025-01-01,Sales,1708026000.0,1111145175.0,596880825.0000002,Management allocation; not statutory segment profit,D001
+DP0038,2025-01-01,Production,1299585000.0,1523856240.0,-224271240.0,Management allocation; not statutory segment profit,D002
+DP0039,2025-01-01,Purchase & Inventory,705489000.0000001,539699085.0,165789915.0000001,Management allocation; not statutory segment profit,D003
+DP0040,2025-02-01,Sales,1662478640.0,1081514637.0,580964003.0000005,Management allocation; not statutory segment profit,D001
+DP0041,2025-02-01,Production,1264929400.0,1483220073.6,-218290673.5999999,Management allocation; not statutory segment profit,D002
+DP0042,2025-02-01,Purchase & Inventory,686675960.0000002,525307109.4000001,161368850.6000001,Management allocation; not statutory segment profit,D003
+DP0043,2025-03-01,Sales,1776347040.0,1155590982.0,620756058.0000005,Management allocation; not statutory segment profit,D001
+DP0044,2025-03-01,Production,1351568400.0,1584810489.6,-233242089.5999999,Management allocation; not statutory segment profit,D002
+DP0045,2025-03-01,Purchase & Inventory,733708560.0000002,561287048.4000001,172421511.6000001,Management allocation; not statutory segment profit,D003
+DP0046,2025-04-01,Sales,1821894400.0,1185221520.0,636672880.0000005,Management allocation; not statutory segment profit,D001
+DP0047,2025-04-01,Production,1386224000.0,1625446656.0,-239222656.0,Management allocation; not statutory segment profit,D002
+DP0048,2025-04-01,Purchase & Inventory,752521600.0000002,575679024.0000001,176842576.0000001,Management allocation; not statutory segment profit,D003
+DP0049,2025-05-01,Sales,1867441760.0,1214852058.0,652589702.0000005,Management allocation; not statutory segment profit,D001
+DP0050,2025-05-01,Production,1420879600.0,1666082822.4,-245203222.3999999,Management allocation; not statutory segment profit,D002
+DP0051,2025-05-01,Purchase & Inventory,771334640.0000002,590070999.6000001,181263640.4000001,Management allocation; not statutory segment profit,D003
+DP0052,2025-06-01,Sales,1890215440.000001,1229667327.0,660548113.0000005,Management allocation; not statutory segment profit,D001
+DP0053,2025-06-01,Production,1438207400.0,1686400905.6,-248193505.5999999,Management allocation; not statutory segment profit,D002
+DP0054,2025-06-01,Purchase & Inventory,780741160.0000002,597266987.4000002,183474172.6,Management allocation; not statutory segment profit,D003
+DP0055,2025-07-01,Sales,1912989120.0,1244482596.0,668506524.0000005,Management allocation; not statutory segment profit,D001
+DP0056,2025-07-01,Production,1455535200.0,1706718988.8,-251183788.8,Management allocation; not statutory segment profit,D002
+DP0057,2025-07-01,Purchase & Inventory,790147680.0000002,604462975.2000002,185684704.8000001,Management allocation; not statutory segment profit,D003
+DP0058,2025-08-01,Sales,1935762800.0,1259297865.0,676464935.0000005,Management allocation; not statutory segment profit,D001
+DP0059,2025-08-01,Production,1472863000.0,1727037072.0,-254174072.0,Management allocation; not statutory segment profit,D002
+DP0060,2025-08-01,Purchase & Inventory,799554200.0000002,611658963.0000001,187895237.0000001,Management allocation; not statutory segment profit,D003
+DP0061,2025-09-01,Sales,1981310160.0,1288928403.0,692381757.0000005,Management allocation; not statutory segment profit,D001
+DP0062,2025-09-01,Production,1507518600.0,1767673238.4,-260154638.3999999,Management allocation; not statutory segment profit,D002
+DP0063,2025-09-01,Purchase & Inventory,818367240.0000002,626050938.6000001,192316301.4000001,Management allocation; not statutory segment profit,D003
+DP0064,2025-10-01,Sales,2026857520.0,1318558941.0,708298579.0,Management allocation; not statutory segment profit,D001
+DP0065,2025-10-01,Production,1542174200.0,1808309404.8,-266135204.8,Management allocation; not statutory segment profit,D002
+DP0066,2025-10-01,Purchase & Inventory,837180280.0,640442914.2,196737365.8,Management allocation; not statutory segment profit,D003
+DP0067,2025-11-01,Sales,2072404880.0,1348189479.0,724215401.0000005,Management allocation; not statutory segment profit,D001
+DP0068,2025-11-01,Production,1576829800.0,1848945571.2,-272115771.1999998,Management allocation; not statutory segment profit,D002
+DP0069,2025-11-01,Purchase & Inventory,855993320.0000002,654834889.8000001,201158430.2000002,Management allocation; not statutory segment profit,D003
+DP0070,2025-12-01,Sales,2117952240.0,1377820017.0,740132223.0000005,Management allocation; not statutory segment profit,D001
+DP0071,2025-12-01,Production,1611485400.0,1889581737.6,-278096337.5999999,Management allocation; not statutory segment profit,D002
+DP0072,2025-12-01,Purchase & Inventory,874806360.0000002,669226865.4000001,205579494.6000001,Management allocation; not statutory segment profit,D003

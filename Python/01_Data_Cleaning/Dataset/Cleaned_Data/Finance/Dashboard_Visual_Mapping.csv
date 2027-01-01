@@ -1,0 +1,19 @@
+﻿Dashboard_Visual,Fields_or_Measures,Visual_Configuration
+Top slicers,Dim_Date[Date]; Dim_Product[Product_Name]; Dim_Geography[Region]; Dim_Warehouse[Warehouse_Name]; Dim_Customer[Customer_Type]; Dim_Material[Material_Category],"Date, Product, Region, Plant/Branch, Customer Type, Material Category"
+KPI 1 Total Revenue,[Net Revenue],Card; currency ₹ Cr
+KPI 2 Gross Profit,[Gross Profit],Card; currency ₹ Cr
+KPI 3 EBITDA,[EBITDA],Card; currency ₹ Cr
+KPI 4 Net Profit,[Net Profit],Card; currency ₹ Cr
+KPI 5 Net Profit Margin,[Net Profit Margin %],Card; percentage
+KPI 6 Operating Cash Flow,[Operating Cash Flow],Card; currency ₹ Cr
+P&L Summary,Dim_Account[Account_Name]; [Net Revenue]; [COGS]; [Gross Profit]; [Operating Expenses]; [EBITDA]; [Depreciation]; [Finance Cost]; [Income Tax]; [Net Profit],"Matrix; rows account group, columns FY"
+Profit by Department,Dim_Department[Department_Name]; [Department Contribution],Bar chart; label as management-allocated contribution
+Revenue vs Cost Trend,Dim_Date[Month_Start]; [Net Revenue]; [COGS] + [Operating Expenses],Clustered column chart
+Margin Trend,[Gross Margin %]; [EBITDA Margin %]; [Net Profit Margin %],Line chart
+Cost Composition,Dim_Account[Account_Group]; COGS and Operating Expenses components,Donut chart
+Working Capital,[Receivables]; [Payables]; [Latest Inventory Value]; [Net Working Capital],4 mini KPI cards
+Cash Flow Analysis,[Operating Cash Flow]; [Investing Cash Flow]; [Financing Cash Flow],Waterfall chart
+Forecast & Future Planning,Dim_Date[Quarter]; [Actual Sales Revenue]; [Forecast Revenue]; [Forecast Profit],Combo chart; filter Scenario
+Key Financial KPIs,"Receivables, Payables, Inventory, Net Working Capital, DSO, DPO, Inventory Turnover",Cards / gauges
+Budget vs Actual,[Budget Revenue]; [Actual Allocated Revenue]; [Budget Cost]; [COGS] + [Operating Expenses],"Clustered columns; use Department_Name, Year/Quarter; Actual Allocated Revenue is management-allocation basis."
+Key Insights,"Net Revenue, Net Profit, margin, cash flow, working capital and forecast measures",Text cards or narrative measures

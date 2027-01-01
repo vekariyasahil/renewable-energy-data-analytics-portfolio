@@ -1,0 +1,9 @@
+﻿Material_ID,Material_Name,Material_Category,UOM
+M001,Solar Cells,Cells,pcs
+M002,EVA Film,EVA,kg
+M003,Solar Glass,Glass,sqm
+M004,Aluminium Frame,Frame,set
+M005,Backsheet,Backsheet,sqm
+M006,Junction Box,Electrical,pcs
+M007,Ribbon & Busbar,Electrical,kg
+M008,Packaging & Consumables,Consumables,set

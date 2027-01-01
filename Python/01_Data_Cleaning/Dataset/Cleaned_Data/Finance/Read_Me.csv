@@ -1,0 +1,17 @@
+﻿Topic,Details
+Dataset purpose,Integrated synthetic practice dataset for PAHAL Renewable Energy Finance Analytics Dashboard.
+Period,2024–2025 actuals; 2026 budget and forecast planning data.
+Currency,"INR only. INR amounts are raw rupees; divide by 10,000,000 to display ₹ Crore."
+Fact row count,"Exactly 50,000 rows across all Fact_ tables."
+Data nature,"Synthetic practice data, not actual PAHAL confidential or audited financial records."
+P&L source of truth,Fact_GL_Transactions is the source for P&L. Journal_ID debit and credit lines balance.
+Sales reconciliation,Fact_Sales Net_Revenue_INR is designed to reconcile to GL Gross Revenue less Sales Returns at annual level.
+Production reconciliation,Fact_Production Total_Production_Cost_INR is aligned to COGS totals by financial year.
+Department profitability,Fact_Department_Performance is a management allocation view. It is not statutory or legal segment profit.
+Purchase vs COGS,Purchases are procurement inflows; they are not the same as COGS because inventory changes and timing matter.
+Inventory snapshots,Inventory rows are synthetic sampled snapshots; latest inventory measure should use the selected latest snapshot date.
+Forecast,"2026 Fact_Forecast rows are scenario planning data, not actuals."
+Power BI import,Import all Fact_ and Dim_ tables. Import reference sheets only if desired; they are not part of the semantic model.
+Relationships,Create the 1:* single-direction relationships listed in Model_Relationships. Avoid fact-to-fact relationships.
+Date table,Mark Dim_Date[Date] as the Date table. Sort Month_Name by Month_Number and use Month_Start for monthly visuals.
+Currency formatting,"For ₹ Cr measures, create display measures dividing INR by 10,000,000 or use a visual display-units setting."

@@ -1,0 +1,21 @@
+﻿Product_ID,Product_Name,Technology,Module_Wattage_W,Module_Type,Product_Category
+PRD001,Mono PERC 550W,Mono PERC,550,Mono-facial,Utility
+PRD002,Mono PERC 545W,Mono PERC,545,Mono-facial,Utility
+PRD003,Mono PERC 535W,Mono PERC,535,Mono-facial,Commercial
+PRD004,TOPCon 580W,TOPCon,580,Mono-facial,Utility
+PRD005,TOPCon 575W,TOPCon,575,Mono-facial,Utility
+PRD006,TOPCon 570W,TOPCon,570,Mono-facial,Commercial
+PRD007,Bifacial 585W,Bifacial,585,Bifacial,Utility
+PRD008,Bifacial 580W,Bifacial,580,Bifacial,Utility
+PRD009,Bifacial 550W,Bifacial,550,Bifacial,Commercial
+PRD010,Mono PERC 450W,Mono PERC,450,Mono-facial,Residential
+PRD011,Mono PERC 440W,Mono PERC,440,Mono-facial,Residential
+PRD012,TOPCon 500W,TOPCon,500,Mono-facial,Commercial
+PRD013,TOPCon 490W,TOPCon,490,Mono-facial,Residential
+PRD014,Bifacial 530W,Bifacial,530,Bifacial,Commercial
+PRD015,Bifacial 525W,Bifacial,525,Bifacial,Residential
+PRD016,Poly 335W,Poly,335,Mono-facial,Legacy
+PRD017,Poly 330W,Poly,330,Mono-facial,Legacy
+PRD018,Mono PERC 600W,Mono PERC,600,Mono-facial,Utility
+PRD019,TOPCon 610W,TOPCon,610,Mono-facial,Utility
+PRD020,Bifacial 600W,Bifacial,600,Bifacial,Utility

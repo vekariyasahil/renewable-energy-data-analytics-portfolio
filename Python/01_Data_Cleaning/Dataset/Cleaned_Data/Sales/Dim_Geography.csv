@@ -1,0 +1,53 @@
+﻿Geography_ID,Country,State,City,Region
+GEO0001,India,Gujarat,Ahmedabad,West
+GEO0002,India,Gujarat,Surat,West
+GEO0003,India,Gujarat,Rajkot,West
+GEO0004,India,Gujarat,Vadodara,West
+GEO0005,India,Gujarat,Bhavnagar,West
+GEO0006,India,Maharashtra,Mumbai,West
+GEO0007,India,Maharashtra,Pune,West
+GEO0008,India,Maharashtra,Nagpur,West
+GEO0009,India,Rajasthan,Jaipur,North
+GEO0010,India,Rajasthan,Jodhpur,North
+GEO0011,India,Rajasthan,Udaipur,North
+GEO0012,India,Delhi,New Delhi,North
+GEO0013,India,Uttar Pradesh,Lucknow,North
+GEO0014,India,Uttar Pradesh,Noida,North
+GEO0015,India,Uttar Pradesh,Varanasi,North
+GEO0016,India,Haryana,Gurugram,North
+GEO0017,India,Punjab,Ludhiana,North
+GEO0018,India,Madhya Pradesh,Indore,Central
+GEO0019,India,Madhya Pradesh,Bhopal,Central
+GEO0020,India,Chhattisgarh,Raipur,Central
+GEO0021,India,Tamil Nadu,Chennai,South
+GEO0022,India,Tamil Nadu,Coimbatore,South
+GEO0023,India,Karnataka,Bengaluru,South
+GEO0024,India,Karnataka,Mysuru,South
+GEO0025,India,Telangana,Hyderabad,South
+GEO0026,India,Andhra Pradesh,Vijayawada,South
+GEO0027,India,Kerala,Kochi,South
+GEO0028,India,Odisha,Bhubaneswar,East
+GEO0029,India,West Bengal,Kolkata,East
+GEO0030,India,Jharkhand,Ranchi,East
+GEO0031,India,Bihar,Patna,East
+GEO0032,India,Assam,Guwahati,East
+GEO0033,UAE,Dubai,Dubai,International
+GEO0034,UAE,Abu Dhabi,Abu Dhabi,International
+GEO0035,USA,California,Los Angeles,International
+GEO0036,USA,Texas,Houston,International
+GEO0037,USA,New Jersey,Newark,International
+GEO0038,Bangladesh,Dhaka,Dhaka,International
+GEO0039,Bangladesh,Chattogram,Chattogram,International
+GEO0040,Sri Lanka,Western,Colombo,International
+GEO0041,Sri Lanka,Central,Kandy,International
+GEO0042,Nepal,Bagmati,Kathmandu,International
+GEO0043,Nepal,Gandaki,Pokhara,International
+GEO0044,Kenya,Nairobi County,Nairobi,International
+GEO0045,South Africa,Gauteng,Johannesburg,International
+GEO0046,Oman,Muscat,Muscat,International
+GEO0047,Saudi Arabia,Riyadh,Riyadh,International
+GEO0048,Qatar,Doha,Doha,International
+GEO0049,Germany,Bavaria,Munich,International
+GEO0050,Netherlands,North Holland,Amsterdam,International
+GEO0051,Australia,New South Wales,Sydney,International
+GEO0052,Australia,Victoria,Melbourne,International

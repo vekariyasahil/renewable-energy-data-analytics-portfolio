@@ -1,0 +1,7 @@
+KPI,Formula,Source,Limitation
+Net Revenue,Sum(Net_Revenue_INR),Fact_Sales,Source-reported net revenue summed at invoice grain
+Gross Profit Proxy,Sum(Net_Revenue_INR)-Sum(Discount_Returns_INR),Fact_Sales,Not equivalent to accounting gross profit unless source cost is available
+Receivables Outstanding,Sum(Outstanding_INR),Fact_Receivables,Snapshot/transaction grain must be checked before aggregation
+Payables Outstanding,Sum(Outstanding_INR),Fact_Payables,Snapshot/transaction grain must be checked before aggregation
+Operating Expense,Sum(Expense_Amount_INR),Fact_Operating_Expenses,Source category classification retained
+Operating Cash Flow,Sum(Net_Operating_CashFlow_INR),Fact_CashFlow,Period-level measure

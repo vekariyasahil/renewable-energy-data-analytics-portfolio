@@ -1,0 +1,6 @@
+﻿Production_Line_ID,Production_Line,Line_Type,Rated_Capacity_MW,Plant_Location
+LINE01,Line - 1,Mono PERC Line,320,Ahmedabad Plant
+LINE02,Line - 2,TOPCon Line,300,Ahmedabad Plant
+LINE03,Line - 3,Bifacial Line,260,Surat Plant
+LINE04,Line - 4,Multi-Technology Line,220,Surat Plant
+LINE05,Line - 5,Legacy Module Line,180,Rajkot Plant

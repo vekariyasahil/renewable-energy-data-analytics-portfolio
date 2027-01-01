@@ -1,0 +1,141 @@
+﻿Table_Name,Column_Name,Data_Type,Description
+Fact_Sales,Sales_Invoice_ID,object,Power BI model field.
+Fact_Sales,Invoice_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Sales,Customer_ID,object,Power BI model field.
+Fact_Sales,Product_ID,object,Power BI model field.
+Fact_Sales,Geography_ID,object,Power BI model field.
+Fact_Sales,Sales_Qty_MW,float64,Power BI model field.
+Fact_Sales,Gross_Revenue_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Sales,Discount_Returns_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Sales,Net_Revenue_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Sales,Sales_Channel,object,Power BI model field.
+Fact_Production,Production_Batch_ID,object,Power BI model field.
+Fact_Production,Production_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Production,Product_ID,object,Power BI model field.
+Fact_Production,Warehouse_ID,object,Power BI model field.
+Fact_Production,Good_Output_MW,float64,Power BI model field.
+Fact_Production,Raw_Material_Cost_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Production,Conversion_Cost_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Production,Total_Production_Cost_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Purchase,Purchase_Line_ID,object,Power BI model field.
+Fact_Purchase,Purchase_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Purchase,Supplier_ID,object,Power BI model field.
+Fact_Purchase,Material_ID,object,Power BI model field.
+Fact_Purchase,Warehouse_ID,object,Power BI model field.
+Fact_Purchase,Purchase_Quantity,float64,Power BI model field.
+Fact_Purchase,UOM,object,Power BI model field.
+Fact_Purchase,Net_Purchase_Value_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Purchase,GST_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Purchase,PO_Status,object,Power BI model field.
+Fact_GL_Transactions,GL_Line_ID,object,Power BI model field.
+Fact_GL_Transactions,Journal_ID,object,Power BI model field.
+Fact_GL_Transactions,Posting_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_GL_Transactions,Account_ID,object,Power BI model field.
+Fact_GL_Transactions,Department_ID,object,Power BI model field.
+Fact_GL_Transactions,Debit_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_GL_Transactions,Credit_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_GL_Transactions,Journal_Type,object,Power BI model field.
+Fact_Receivables,AR_ID,object,Power BI model field.
+Fact_Receivables,Sales_Invoice_ID,object,Power BI model field.
+Fact_Receivables,Customer_ID,object,Power BI model field.
+Fact_Receivables,Invoice_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Receivables,Due_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Receivables,Invoice_Amount_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Receivables,Collected_Amount_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Receivables,Outstanding_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Payables,AP_ID,object,Power BI model field.
+Fact_Payables,Purchase_Line_ID,object,Power BI model field.
+Fact_Payables,Supplier_ID,object,Power BI model field.
+Fact_Payables,Invoice_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Payables,Due_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Payables,Invoice_Amount_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Payables,Paid_Amount_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Payables,Outstanding_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Inventory,Inventory_Snapshot_ID,object,Power BI model field.
+Fact_Inventory,Snapshot_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Inventory,Material_ID,object,Power BI model field.
+Fact_Inventory,Warehouse_ID,object,Power BI model field.
+Fact_Inventory,Opening_Stock_Value_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Inventory,Inward_Value_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Inventory,Outward_Value_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Inventory,Closing_Stock_Value_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Inventory,Inventory_Value_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Inventory,Stock_Age_Days,int64,Power BI model field.
+Fact_Inventory,Age_Bucket,category,Power BI model field.
+Fact_CashFlow,CashFlow_ID,object,Power BI model field.
+Fact_CashFlow,Period_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_CashFlow,Department_ID,object,Power BI model field.
+Fact_CashFlow,Operating_Cash_Inflow_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_CashFlow,Operating_Cash_Outflow_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_CashFlow,Investing_CashFlow_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_CashFlow,Financing_CashFlow_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_CashFlow,Net_Operating_CashFlow_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Operating_Expenses,Expense_ID,object,Power BI model field.
+Fact_Operating_Expenses,Expense_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Operating_Expenses,Department_ID,object,Power BI model field.
+Fact_Operating_Expenses,Expense_Category,object,Power BI model field.
+Fact_Operating_Expenses,Expense_Amount_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Department_Performance,Department_Period_ID,object,Power BI model field.
+Fact_Department_Performance,Month_Start,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Department_Performance,Department_Name,object,Power BI model field.
+Fact_Department_Performance,Allocated_Revenue_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Department_Performance,Allocated_Cost_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Department_Performance,Department_Contribution_INR,float64,Management allocation contribution; not statutory segment profit.
+Fact_Department_Performance,Allocation_Note,object,Power BI model field.
+Fact_Department_Performance,Department_ID,object,Power BI model field.
+Fact_Forecast,Forecast_ID,object,Power BI model field.
+Fact_Forecast,Forecast_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Forecast,Department_Name,object,Power BI model field.
+Fact_Forecast,Scenario,object,Power BI model field.
+Fact_Forecast,Forecast_Revenue_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Forecast,Forecast_Cost_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Forecast,Forecast_Profit_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Forecast,Department_ID,object,Power BI model field.
+Fact_Budget,Budget_ID,object,Power BI model field.
+Fact_Budget,Budget_Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Fact_Budget,Department_Name,object,Power BI model field.
+Fact_Budget,Revenue_Budget_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Budget,Cost_Budget_INR,float64,"Financial amount in Indian Rupees; divide by 10,000,000 for ₹ Crore display."
+Fact_Budget,Budget_Version,object,Power BI model field.
+Fact_Budget,Department_ID,object,Power BI model field.
+Dim_Date,Date,datetime64[ns],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Dim_Date,Date_Key,int64,Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Dim_Date,Year,int32,Power BI model field.
+Dim_Date,Month_Number,int32,Power BI model field.
+Dim_Date,Month_Name,object,Power BI model field.
+Dim_Date,Month_Start,datetime64[s],Date field; relate to Dim_Date[Date] where listed in Model_Relationships.
+Dim_Date,Quarter,object,Power BI model field.
+Dim_Date,Financial_Year,object,Power BI model field.
+Dim_Date,Month_Sort,int32,Power BI model field.
+Dim_Account,Account_ID,object,Power BI model field.
+Dim_Account,Account_Name,object,Power BI model field.
+Dim_Account,Account_Group,object,Power BI model field.
+Dim_Account,Statement_Type,object,Power BI model field.
+Dim_Account,Normal_Balance,object,Power BI model field.
+Dim_Department,Department_ID,object,Power BI model field.
+Dim_Department,Department_Name,object,Power BI model field.
+Dim_Department,Function,object,Power BI model field.
+Dim_Product,Product_ID,object,Power BI model field.
+Dim_Product,Product_Name,object,Power BI model field.
+Dim_Product,Technology,object,Power BI model field.
+Dim_Product,Module_Wattage_W,int64,Power BI model field.
+Dim_Material,Material_ID,object,Power BI model field.
+Dim_Material,Material_Name,object,Power BI model field.
+Dim_Material,Material_Category,object,Power BI model field.
+Dim_Material,UOM,object,Power BI model field.
+Dim_Supplier,Supplier_ID,object,Power BI model field.
+Dim_Supplier,Supplier_Name,object,Power BI model field.
+Dim_Supplier,Country,object,Power BI model field.
+Dim_Geography,Geography_ID,object,Power BI model field.
+Dim_Geography,Country,object,Power BI model field.
+Dim_Geography,State,object,Power BI model field.
+Dim_Geography,City,object,Power BI model field.
+Dim_Geography,Region,object,Power BI model field.
+Dim_Warehouse,Warehouse_ID,object,Power BI model field.
+Dim_Warehouse,Warehouse_Name,object,Power BI model field.
+Dim_Warehouse,City,object,Power BI model field.
+Dim_Warehouse,State,object,Power BI model field.
+Dim_Customer,Customer_ID,object,Power BI model field.
+Dim_Customer,Customer_Name,object,Power BI model field.
+Dim_Customer,Customer_Segment,object,Power BI model field.
+Dim_Customer,Customer_Type,object,Power BI model field.

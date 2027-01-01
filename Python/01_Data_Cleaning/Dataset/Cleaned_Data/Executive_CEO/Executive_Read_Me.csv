@@ -1,0 +1,15 @@
+﻿Topic,Details
+Purpose,Synthetic PAHAL Renewable Energy Executive Analytics practice model; not audited company data.
+Primary table,Fact_Executive_Summary is the dashboard-ready executive fact table.
+Grain,Month x Product x Geography x Plant x Branch x Customer Type; 36 months Jan-2024 to Dec-2026.
+Currency,All monetary fields are INR; use display units Lakhs/Crores in Power BI.
+Date,Relate Dim_Date[Date] to both executive fact tables' Month_Start; mark Dim_Date as Date table.
+Slicers,"Use Financial_Year, Product_Name, Region, Plant_Name, Branch_Name and Customer_Type."
+Department contribution,"Use existing Fact_Department_Performance; this is management allocation, not statutory segment profit."
+Scenario fact,"Fact_Executive_Scenarios contains Budget, Base, Optimistic and Pessimistic scenarios."
+Detailed drill-through,Original detailed finance/sales/production/purchase/AR/AP/inventory/cashflow tables are retained.
+Avoid double counting,Do not combine totals from executive summary fact with original transaction facts in the same KPI.
+Relationships,Follow Executive_Model_Relationships; dimensions filter facts one-way; avoid many-to-many.
+Important,"Workbook load does not auto-build visuals. Create relationships, measures, then visuals per Executive_Visual_Mapping."
+Data quality,Synthetic executive reporting mart is not transaction-level reconciled to the original detailed finance tables.
+Executive dimensions,"Use Dim_Executive_Date, Dim_Executive_Product and Dim_Executive_Geography for relationships to executive facts; these keys are purpose-built and do not rely on the original detailed model dimensions."

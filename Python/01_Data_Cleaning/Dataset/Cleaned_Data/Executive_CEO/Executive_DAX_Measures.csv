@@ -1,0 +1,31 @@
+﻿Measure_Name,DAX_Formula,Usage_Notes
+Total Revenue,SUM(Fact_Executive_Summary[Net_Revenue_INR]),Currency
+Gross Profit,SUM(Fact_Executive_Summary[Gross_Profit_INR]),Currency
+Gross Profit Margin,"DIVIDE([Gross Profit],[Total Revenue])",Percentage
+EBITDA,SUM(Fact_Executive_Summary[EBITDA_INR]),Currency
+EBITDA Margin,"DIVIDE([EBITDA],[Total Revenue])",Percentage
+Net Profit,SUM(Fact_Executive_Summary[Net_Profit_INR]),Currency
+Net Profit Margin,"DIVIDE([Net Profit],[Total Revenue])",Percentage
+Operating Cash Flow,SUM(Fact_Executive_Summary[Operating_Cash_Flow_INR]),Currency
+Total Sales Volume MW,SUM(Fact_Executive_Summary[Sales_Volume_MW]),MW
+Actual Production MW,SUM(Fact_Executive_Summary[Actual_Production_MW]),MW
+Planned Production MW,SUM(Fact_Executive_Summary[Planned_Production_MW]),MW
+Production Achievement %,"DIVIDE([Actual Production MW],[Planned Production MW])",Percentage
+Avg Rejection Rate,AVERAGE(Fact_Executive_Summary[Rejection_Rate]),Percentage
+Capacity Utilization,AVERAGE(Fact_Executive_Summary[Capacity_Utilization]),Percentage
+Purchase Value,SUM(Fact_Executive_Summary[Purchase_Value_INR]),Currency
+Inventory Value,SUM(Fact_Executive_Summary[Inventory_Value_INR]),Currency
+Inventory Turns,AVERAGE(Fact_Executive_Summary[Inventory_Turns]),Times
+Receivables,SUM(Fact_Executive_Summary[Accounts_Receivable_INR]),Currency
+Payables,SUM(Fact_Executive_Summary[Accounts_Payable_INR]),Currency
+Net Working Capital,SUM(Fact_Executive_Summary[Net_Working_Capital_INR]),Currency
+Revenue Budget,SUM(Fact_Executive_Summary[Revenue_Budget_INR]),Currency
+Cost Budget,SUM(Fact_Executive_Summary[Cost_Budget_INR]),Currency
+Revenue Forecast,SUM(Fact_Executive_Summary[Revenue_Forecast_INR]),Currency
+Cost Forecast,SUM(Fact_Executive_Summary[Cost_Forecast_INR]),Currency
+Budget Revenue Variance,[Total Revenue]-[Revenue Budget],Currency
+Budget Revenue Variance %,"DIVIDE([Budget Revenue Variance],[Revenue Budget])",Percentage
+Forecast Profit,[Revenue Forecast]-[Cost Forecast],Currency
+Investing Cash Flow,SUM(Fact_Executive_Summary[Investing_Cash_Flow_INR]),Currency
+Financing Cash Flow,SUM(Fact_Executive_Summary[Financing_Cash_Flow_INR]),Currency
+Net Cash Flow,SUM(Fact_Executive_Summary[Net_Cash_Flow_INR]),Currency

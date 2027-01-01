@@ -1,0 +1,21 @@
+﻿Product_ID,Product_Name,Module_Wattage_W,Technology,Module_Type
+PRD001,Mono PERC 550W,550,Mono PERC,Mono-facial
+PRD002,Mono PERC 545W,545,Mono PERC,Mono-facial
+PRD003,Mono PERC 535W,535,Mono PERC,Mono-facial
+PRD004,TOPCon 580W,580,TOPCon,Mono-facial
+PRD005,TOPCon 575W,575,TOPCon,Mono-facial
+PRD006,TOPCon 570W,570,TOPCon,Mono-facial
+PRD007,Bifacial 585W,585,Bifacial,Bifacial
+PRD008,Bifacial 580W,580,Bifacial,Bifacial
+PRD009,Bifacial 550W,550,Bifacial,Bifacial
+PRD010,Mono PERC 450W,450,Mono PERC,Mono-facial
+PRD011,Mono PERC 440W,440,Mono PERC,Mono-facial
+PRD012,TOPCon 500W,500,TOPCon,Mono-facial
+PRD013,TOPCon 490W,490,TOPCon,Mono-facial
+PRD014,Bifacial 530W,530,Bifacial,Bifacial
+PRD015,Bifacial 525W,525,Bifacial,Bifacial
+PRD016,Poly 335W,335,Poly,Mono-facial
+PRD017,Poly 330W,330,Poly,Mono-facial
+PRD018,Mono PERC 600W,600,Mono PERC,Mono-facial
+PRD019,TOPCon 610W,610,TOPCon,Mono-facial
+PRD020,Bifacial 600W,600,Bifacial,Bifacial

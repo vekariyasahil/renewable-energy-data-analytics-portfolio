@@ -1,0 +1,41 @@
+﻿Measure_Name,DAX_Formula,Usage_Notes
+GL Debit,GL Debit = SUM(Fact_GL_Transactions[Debit_INR]),Base measure
+GL Credit,GL Credit = SUM(Fact_GL_Transactions[Credit_INR]),Base measure
+Gross Revenue,"Gross Revenue = CALCULATE([GL Credit] - [GL Debit], Dim_Account[Account_Group] = ""Revenue"")",P&L
+Sales Returns,"Sales Returns = CALCULATE([GL Debit] - [GL Credit], Dim_Account[Account_Group] = ""Contra Revenue"")",P&L
+Net Revenue,Net Revenue = [Gross Revenue] - [Sales Returns],P&L
+COGS,"COGS = CALCULATE([GL Debit] - [GL Credit], Dim_Account[Account_Group] = ""COGS"")",P&L
+Gross Profit,Gross Profit = [Net Revenue] - [COGS],P&L
+Gross Margin %,"Gross Margin % = DIVIDE([Gross Profit], [Net Revenue], 0)",P&L
+Operating Expenses,"Operating Expenses = CALCULATE([GL Debit] - [GL Credit], Dim_Account[Account_Group] = ""Operating Expense"")",P&L
+EBITDA,EBITDA = [Gross Profit] - [Operating Expenses],P&L
+EBITDA Margin %,"EBITDA Margin % = DIVIDE([EBITDA], [Net Revenue], 0)",P&L
+Depreciation,"Depreciation = CALCULATE([GL Debit] - [GL Credit], Dim_Account[Account_Group] = ""Depreciation"")",P&L
+Finance Cost,"Finance Cost = CALCULATE([GL Debit] - [GL Credit], Dim_Account[Account_Group] = ""Finance Cost"")",P&L
+Income Tax,"Income Tax = CALCULATE([GL Debit] - [GL Credit], Dim_Account[Account_Group] = ""Tax"")",P&L
+Net Profit,Net Profit = [EBITDA] - [Depreciation] - [Finance Cost] - [Income Tax],P&L
+Net Profit Margin %,"Net Profit Margin % = DIVIDE([Net Profit], [Net Revenue], 0)",P&L
+Actual Sales Revenue,Actual Sales Revenue = SUM(Fact_Sales[Net_Revenue_INR]),Operational cross-check
+Production Cost,Production Cost = SUM(Fact_Production[Total_Production_Cost_INR]),Operations
+Purchase Value,Purchase Value = SUM(Fact_Purchase[Net_Purchase_Value_INR]),Procurement
+Inventory Value,Inventory Value = SUM(Fact_Inventory[Inventory_Value_INR]),Working capital
+Latest Inventory Value,"Latest Inventory Value = VAR d = MAX(Dim_Date[Date]) VAR snap = CALCULATE(MAX(Fact_Inventory[Snapshot_Date]), REMOVEFILTERS(Dim_Date), Fact_Inventory[Snapshot_Date] <= d) RETURN CALCULATE(SUM(Fact_Inventory[Inventory_Value_INR]), REMOVEFILTERS(Dim_Date), Fact_Inventory[Snapshot_Date] = snap)",Working capital; latest snapshot
+Receivables,Receivables = SUM(Fact_Receivables[Outstanding_INR]),Working capital
+Payables,Payables = SUM(Fact_Payables[Outstanding_INR]),Working capital
+Net Working Capital,Net Working Capital = [Receivables] + [Latest Inventory Value] - [Payables],Working capital
+Operating Cash Flow,Operating Cash Flow = SUM(Fact_CashFlow[Net_Operating_CashFlow_INR]),Cash flow
+Investing Cash Flow,Investing Cash Flow = SUM(Fact_CashFlow[Investing_CashFlow_INR]),Cash flow
+Financing Cash Flow,Financing Cash Flow = SUM(Fact_CashFlow[Financing_CashFlow_INR]),Cash flow
+Total Cash Flow,Total Cash Flow = [Operating Cash Flow] + [Investing Cash Flow] + [Financing Cash Flow],Cash flow
+Budget Revenue,Budget Revenue = SUM(Fact_Budget[Revenue_Budget_INR]),Budget
+Budget Cost,Budget Cost = SUM(Fact_Budget[Cost_Budget_INR]),Budget
+Revenue Variance,Revenue Variance = [Actual Sales Revenue] - [Budget Revenue],Budget; align date/department context
+Revenue Variance %,"Revenue Variance % = DIVIDE([Revenue Variance], [Budget Revenue], 0)",Budget
+Forecast Revenue,Forecast Revenue = SUM(Fact_Forecast[Forecast_Revenue_INR]),Forecast
+Forecast Cost,Forecast Cost = SUM(Fact_Forecast[Forecast_Cost_INR]),Forecast
+Forecast Profit,Forecast Profit = SUM(Fact_Forecast[Forecast_Profit_INR]),Forecast
+Department Contribution,Department Contribution = SUM(Fact_Department_Performance[Department_Contribution_INR]),Management allocation; not statutory segment profit
+DSO Days,"DSO Days = DIVIDE([Receivables], [Net Revenue]) * DISTINCTCOUNT(Dim_Date[Date])",Simplified DSO; use rolling 90-day revenue for period analysis
+DPO Days,"DPO Days = DIVIDE([Payables], [Purchase Value]) * DISTINCTCOUNT(Dim_Date[Date])",Simplified DPO; use rolling 90-day purchases for period analysis
+Inventory Turnover,"Inventory Turnover = DIVIDE([COGS], [Latest Inventory Value], 0)",Simplified period turnover; annualize for monthly views
+Actual Allocated Revenue,"Actual Allocated Revenue = IF(SELECTEDVALUE(Dim_Department[Department_ID]) = ""D005"", CALCULATE(SUM(Fact_Department_Performance[Allocated_Revenue_INR]), REMOVEFILTERS(Dim_Department)), SUM(Fact_Department_Performance[Allocated_Revenue_INR]))",Use with Dim_Department and Fact_Budget; D005 is the Company Total roll-up.

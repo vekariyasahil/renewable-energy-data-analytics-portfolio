@@ -1,0 +1,87 @@
+department,workbook,sheet,rows_before,rows_after_blank_removal,rows_after_cleaning,columns_before,columns_after,exact_duplicate_rows_removed,fully_blank_rows_removed,date_parse_notes,output_csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Sales,9000,9000,9000,10,10,0,0,Invoice_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Sales.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Production,8000,8000,8000,8,8,0,0,Production_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Production.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Purchase,8000,8000,8000,10,10,0,0,Purchase_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Purchase.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_GL_Transactions,12000,12000,12000,8,8,0,0,Posting_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_GL_Transactions.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Receivables,3000,3000,3000,8,8,0,0,Invoice_Date: 0 non-null values failed date parsing; Due_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Receivables.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Payables,2500,2500,2500,8,8,0,0,Invoice_Date: 0 non-null values failed date parsing; Due_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Payables.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Inventory,1500,1500,1500,11,11,0,0,Snapshot_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Inventory.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_CashFlow,500,500,500,8,8,0,0,Period_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_CashFlow.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Operating_Expenses,2000,2000,2000,5,5,0,0,Expense_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Operating_Expenses.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Department_Performance,72,72,72,8,8,0,0,Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Department_Performance.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Forecast,2000,2000,2000,8,8,0,0,Forecast_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Forecast.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Budget,1428,1428,1428,7,7,0,0,Budget_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Budget.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Date,1096,1096,1096,9,8,0,0,Date: 0 non-null values failed date parsing; Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Date.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Account,14,14,14,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Account.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Department,5,5,5,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Department.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Product,8,8,8,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Product.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Material,8,8,8,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Material.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Supplier,30,30,30,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Supplier.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Geography,10,10,10,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Geography.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Warehouse,5,5,5,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Warehouse.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Customer,1494,1494,1494,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Customer.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Model_Relationships,31,31,31,6,6,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Model_Relationships.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,DAX_Measures,40,40,40,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/DAX_Measures.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,KPI_Definitions,12,12,12,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/KPI_Definitions.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dashboard_Visual_Mapping,18,18,18,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dashboard_Visual_Mapping.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Data_Dictionary,140,140,140,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Data_Dictionary.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Read_Me,16,16,16,2,2,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Read_Me.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Validation_Summary,7,7,7,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Validation_Summary.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Plant,3,3,3,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Plant.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Branch,6,6,6,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Branch.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Customer_Type,3,3,3,2,2,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Customer_Type.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Scenario,5,5,5,2,2,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Scenario.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Executive_Summary,6480,6480,6480,53,53,0,0,Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Executive_Summary.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Fact_Executive_Scenarios,25920,25920,25920,12,12,0,0,Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Fact_Executive_Scenarios.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Executive_Model_Relationships,13,13,13,6,6,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Executive_Model_Relationships.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Executive_DAX_Measures,30,30,30,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Executive_DAX_Measures.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Executive_Visual_Mapping,13,13,13,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Executive_Visual_Mapping.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Executive_Read_Me,14,14,14,2,2,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Executive_Read_Me.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Executive_Data_Dictionary,76,76,76,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Executive_Data_Dictionary.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Executive_Date,36,36,36,6,6,0,0,Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Executive_Date.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Executive_Product,4,4,4,2,2,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Executive_Product.csv
+Executive_CEO,Executive_Analytics_Dataset.xlsx,Dim_Executive_Geography,5,5,5,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Executive_CEO/Dim_Executive_Geography.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Sales,9000,9000,9000,10,10,0,0,Invoice_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Sales.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Production,8000,8000,8000,8,8,0,0,Production_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Production.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Purchase,8000,8000,8000,10,10,0,0,Purchase_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Purchase.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_GL_Transactions,12000,12000,12000,8,8,0,0,Posting_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_GL_Transactions.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Receivables,3000,3000,3000,8,8,0,0,Invoice_Date: 0 non-null values failed date parsing; Due_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Receivables.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Payables,2500,2500,2500,8,8,0,0,Invoice_Date: 0 non-null values failed date parsing; Due_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Payables.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Inventory,1500,1500,1500,11,11,0,0,Snapshot_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Inventory.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_CashFlow,500,500,500,8,8,0,0,Period_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_CashFlow.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Operating_Expenses,2000,2000,2000,5,5,0,0,Expense_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Operating_Expenses.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Department_Performance,72,72,72,8,8,0,0,Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Department_Performance.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Forecast,2000,2000,2000,8,8,0,0,Forecast_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Forecast.csv
+Finance,Finance_Analytics_Dataset.xlsx,Fact_Budget,1428,1428,1428,7,7,0,0,Budget_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Fact_Budget.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Date,1096,1096,1096,9,8,0,0,Date: 0 non-null values failed date parsing; Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Date.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Account,14,14,14,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Account.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Department,5,5,5,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Department.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Product,8,8,8,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Product.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Material,8,8,8,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Material.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Supplier,30,30,30,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Supplier.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Geography,10,10,10,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Geography.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Warehouse,5,5,5,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Warehouse.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dim_Customer,1494,1494,1494,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dim_Customer.csv
+Finance,Finance_Analytics_Dataset.xlsx,Model_Relationships,31,31,31,6,6,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Model_Relationships.csv
+Finance,Finance_Analytics_Dataset.xlsx,DAX_Measures,40,40,40,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/DAX_Measures.csv
+Finance,Finance_Analytics_Dataset.xlsx,KPI_Definitions,12,12,12,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/KPI_Definitions.csv
+Finance,Finance_Analytics_Dataset.xlsx,Dashboard_Visual_Mapping,18,18,18,3,3,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Dashboard_Visual_Mapping.csv
+Finance,Finance_Analytics_Dataset.xlsx,Data_Dictionary,140,140,140,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Data_Dictionary.csv
+Finance,Finance_Analytics_Dataset.xlsx,Read_Me,16,16,16,2,2,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Read_Me.csv
+Finance,Finance_Analytics_Dataset.xlsx,Validation_Summary,7,7,7,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Finance/Validation_Summary.csv
+Production,Production_Analytics_Dataset.xlsx,Fact_Production,10000,10000,10000,16,16,0,0,Production_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Production/Fact_Production.csv
+Production,Production_Analytics_Dataset.xlsx,Dim_Date,731,731,731,11,11,0,0,Date: 0 non-null values failed date parsing; Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Production/Dim_Date.csv
+Production,Production_Analytics_Dataset.xlsx,Dim_Product,20,20,20,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Production/Dim_Product.csv
+Production,Production_Analytics_Dataset.xlsx,Dim_ProductionLine,5,5,5,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Production/Dim_ProductionLine.csv
+Production,Production_Analytics_Dataset.xlsx,Dim_Shift,3,3,3,4,4,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Production/Dim_Shift.csv
+Production,Production_Analytics_Dataset.xlsx,Dim_Machine,15,15,15,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Production/Dim_Machine.csv
+Production,Production_Analytics_Dataset.xlsx,Dim_Operator,50,50,50,6,6,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Production/Dim_Operator.csv
+Production,Production_Analytics_Dataset.xlsx,Fact_Production_Target,2400,2400,2400,5,5,0,0,Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Production/Fact_Production_Target.csv
+Sales,Sales_Analytics_Dataset.xlsx,Fact_Sales,10000,10000,10000,26,26,0,0,Order_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Sales/Fact_Sales.csv
+Sales,Sales_Analytics_Dataset.xlsx,Dim_Date,731,731,731,11,11,0,0,Date: 0 non-null values failed date parsing; Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Sales/Dim_Date.csv
+Sales,Sales_Analytics_Dataset.xlsx,Dim_Geography,52,52,52,5,5,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Sales/Dim_Geography.csv
+Sales,Sales_Analytics_Dataset.xlsx,Dim_Distributor,300,300,300,11,11,0,0,Onboarding_Date: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Sales/Dim_Distributor.csv
+Sales,Sales_Analytics_Dataset.xlsx,Dim_Branch,50,50,50,9,9,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Sales/Dim_Branch.csv
+Sales,Sales_Analytics_Dataset.xlsx,Dim_Product,20,20,20,6,6,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Sales/Dim_Product.csv
+Sales,Sales_Analytics_Dataset.xlsx,Dim_Salesperson,100,100,100,7,7,0,0,,01_Data_Cleaning/Dataset/Cleaned_Data/Sales/Dim_Salesperson.csv
+Sales,Sales_Analytics_Dataset.xlsx,Fact_Sales_Target,1200,1200,1200,10,10,0,0,Month_Start: 0 non-null values failed date parsing,01_Data_Cleaning/Dataset/Cleaned_Data/Sales/Fact_Sales_Target.csv

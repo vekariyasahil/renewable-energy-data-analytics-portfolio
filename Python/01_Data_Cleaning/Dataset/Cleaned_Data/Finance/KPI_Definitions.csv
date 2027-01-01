@@ -1,0 +1,13 @@
+﻿KPI,Calculation_Definition,Source,Unit
+Net Revenue,Gross Revenue less Sales Returns,Fact_GL_Transactions,INR
+Gross Profit,Net Revenue less COGS,Fact_GL_Transactions,INR
+EBITDA,Gross Profit less Operating Expenses,Fact_GL_Transactions,INR
+Net Profit,"EBITDA less Depreciation, Finance Cost and Income Tax",Fact_GL_Transactions,INR
+Department Contribution,Allocated departmental revenue less allocated cost; management view only,Fact_Department_Performance,INR
+Operating Cash Flow,Operating cash inflow less operating cash outflow,Fact_CashFlow,INR
+Net Working Capital,Receivables + Inventory - Payables,AR + Inventory + AP,INR
+Budget Variance,Actual less approved/revised budget,Actual facts + Fact_Budget,INR
+Forecast Profit,Forecast Revenue less Forecast Cost,Fact_Forecast,INR
+DSO,Receivables / rolling credit sales x days,AR + Sales,Days
+DPO,Payables / rolling purchases x days,AP + Purchase,Days
+Inventory Turnover,COGS / average inventory,GL + Inventory,Times

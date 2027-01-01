@@ -1,0 +1,8 @@
+﻿Validation_Check,Observed_Value,Expected_Value,Status
+Total Fact Rows,50000,"50,000",PASS
+Balanced GL Journals,6000,"6,000 journals",PASS
+Maximum Journal Imbalance INR,0,0.00,PASS
+Sales vs GL Net Revenue 2024 INR,-1.52587890625e-05,0.00,PASS
+Sales vs GL Net Revenue 2025 INR,-7.62939453125e-06,0.00,PASS
+Actual Data Period,2024-01 to 2025-12,2024-01 to 2025-12,PASS
+Forecast Data Period,2026,2026,PASS

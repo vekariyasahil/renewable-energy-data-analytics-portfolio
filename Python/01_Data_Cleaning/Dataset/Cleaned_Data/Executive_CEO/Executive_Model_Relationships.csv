@@ -1,0 +1,14 @@
+﻿One_Side_Table,One_Side_Column,Many_Side_Table,Many_Side_Column,Cardinality,Status
+Dim_Executive_Date,Month_Start,Fact_Executive_Summary,Month_Start,1:*,Active
+Dim_Executive_Product,Product_ID,Fact_Executive_Summary,Product_ID,1:*,Active
+Dim_Executive_Geography,Geography_ID,Fact_Executive_Summary,Geography_ID,1:*,Active
+Dim_Plant,Plant_ID,Fact_Executive_Summary,Plant_ID,1:*,Active
+Dim_Branch,Branch_ID,Fact_Executive_Summary,Branch_ID,1:*,Active
+Dim_Customer_Type,Customer_Type_ID,Fact_Executive_Summary,Customer_Type_ID,1:*,Active
+Dim_Scenario,Scenario_ID,Fact_Executive_Scenarios,Scenario_ID,1:*,Active
+Dim_Executive_Date,Month_Start,Fact_Executive_Scenarios,Month_Start,1:*,Active
+Dim_Executive_Product,Product_ID,Fact_Executive_Scenarios,Product_ID,1:*,Active
+Dim_Executive_Geography,Geography_ID,Fact_Executive_Scenarios,Geography_ID,1:*,Active
+Dim_Plant,Plant_ID,Fact_Executive_Scenarios,Plant_ID,1:*,Active
+Dim_Branch,Branch_ID,Fact_Executive_Scenarios,Branch_ID,1:*,Active
+Dim_Customer_Type,Customer_Type_ID,Fact_Executive_Scenarios,Customer_Type_ID,1:*,Active

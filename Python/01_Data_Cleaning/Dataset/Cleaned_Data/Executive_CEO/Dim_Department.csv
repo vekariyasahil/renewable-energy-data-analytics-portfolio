@@ -1,0 +1,6 @@
+﻿Department_ID,Department_Name,Function
+D001,Sales,Revenue generation
+D002,Production,Manufacturing
+D003,Purchase & Inventory,Procurement and inventory
+D004,Finance,Corporate finance
+D005,Company Total,Management roll-up; not a posting department
