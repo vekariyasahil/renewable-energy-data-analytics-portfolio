@@ -21,9 +21,10 @@ Executive KPIs, revenue and profitability trends, department contribution, produ
 ## Technology Stack
 - Microsoft Power BI – data modeling, DAX, report pages, and interactive visuals
 - Microsoft Excel – source workbooks and data review
-- SQL – analytical queries and data exploration
-- CSV – table exports and portable data files
-- GitHub – source/documentation versioning and portfolio presentation
+- SQL - analytical queries and data exploration
+- Python - planned for data cleaning, exploratory data analysis, and automation
+- CSV - table exports and portable data files
+- GitHub - source/documentation versioning and portfolio presentation
 
 ## Repository Structure
 
